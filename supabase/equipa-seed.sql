@@ -94,7 +94,8 @@ select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$),
     "titulo": "Espírito de equipa",
     "icone": "equipa",
     "descricao": "Partilhamos informação, ajudamos a resolver problemas e garantimos que cada processo tem um responsável claro.",
-    "naPratica": "Um cliente a quem a Carolina enviou uma proposta liga para a Famatour. A Fabiana atende, consulta o processo e responde se tiver a certeza. Regista a chamada e avisa logo a Carolina do que o cliente quer. A Carolina retoma o contacto com a informação toda e dá seguimento ao pedido.\n\nA regra para a equipa: quem atende ajuda logo no que consegue confirmar e garante que o pedido tem seguimento. A Carolina continua responsável pelo processo. Se estiver ausente e o prazo for apertado, a Fabiana assegura a resposta combinada entre a Carolina e o cliente."
+    "naPratica": "Um cliente a quem a Carolina enviou uma proposta liga para a Famatour. A Fabiana atende, consulta o processo e responde se tiver a certeza. Regista a chamada e avisa logo a Carolina do que o cliente quer. A Carolina retoma o contacto com a informação toda e dá seguimento ao pedido.\n\nA regra para a equipa: quem atende ajuda logo no que consegue confirmar e garante que o pedido tem seguimento. A Carolina continua responsável pelo processo. Se estiver ausente e o prazo for apertado, a Fabiana assegura a resposta combinada entre a Carolina e o cliente.",
+    "exemploValidado": true
   },
   {
     "slug": "iniciativa-e-melhoria",

@@ -93,7 +93,7 @@ export const ESQUEMAS_BLOCOS: { [K in keyof BlocosEquipa]: z.ZodType<BlocosEquip
     pilares: z.array(z.object({ icone, titulo: texto })),
   }),
   valores: z.array(
-    z.object({ slug: texto, titulo: texto, icone, descricao: texto, naPratica: texto })
+    z.object({ slug: texto, titulo: texto, icone, descricao: texto, naPratica: texto, exemploValidado: z.boolean().optional() })
   ),
   pessoas: z.array(pessoa).min(1),
   decisoes: z.object({ tipos: z.array(tipoDecisao), regraInformar: texto }),

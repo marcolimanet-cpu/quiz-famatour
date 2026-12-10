@@ -37,9 +37,11 @@ export default async function Valores() {
                   <div className="mt-auto border-t-4 border-dourado-400 bg-dourado-100/70 p-6 sm:px-7">
                     <p className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#7a5614]">
                       Na prática
-                      <span className="rounded-full bg-white px-2 py-0.5 normal-case tracking-normal ring-1 ring-dourado-400/60">
-                        Exemplo proposto
-                      </span>
+                      {!v.exemploValidado && (
+                        <span className="rounded-full bg-white px-2 py-0.5 normal-case tracking-normal ring-1 ring-dourado-400/60">
+                          Exemplo proposto
+                        </span>
+                      )}
                     </p>
                     <p className="mt-2 whitespace-pre-line text-[15px] leading-relaxed text-azul-950">{v.naPratica}</p>
                   </div>
