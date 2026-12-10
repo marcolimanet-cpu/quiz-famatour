@@ -325,8 +325,8 @@ const PESSOAS: Pessoa[] = [
   },
   {
     slug: "constanca",
-    nome: "Constança",
-    iniciais: "Co",
+    nome: "Constança Almeida",
+    iniciais: "CA",
     cargo: "Diretora de Desenvolvimento e Expansão dos Embaixadores CruiseLovers",
     reportaA: "Daniela Ferreira",
     dirige: "A atividade e o desenvolvimento da rede de embaixadores.",
@@ -340,8 +340,8 @@ const PESSOAS: Pessoa[] = [
   },
   {
     slug: "carolina",
-    nome: "Carolina",
-    iniciais: "Ca",
+    nome: "Carolina Vilaça",
+    iniciais: "CV",
     cargo: "Diretora de Propostas e Seguimento Comercial",
     reportaA: "Rafaela Silva",
     dirige:
@@ -356,8 +356,8 @@ const PESSOAS: Pessoa[] = [
   },
   {
     slug: "fabiana",
-    nome: "Fabiana",
-    iniciais: "F",
+    nome: "Fabiana Rodrigues",
+    iniciais: "FR",
     cargo: "Diretora de Acompanhamento ao Cliente",
     reportaA: "Rafaela Silva",
     dirige:
