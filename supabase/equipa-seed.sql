@@ -102,7 +102,7 @@ select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$),
     "titulo": "Iniciativa e melhoria",
     "icone": "lampada",
     "descricao": "Propomos melhorias, testamos ideias e corrigimos as causas dos erros que se repetem.",
-    "naPratica": "A Fabiana repara que vários clientes perguntam se as bebidas e as gorjetas estão incluídas no orçamento do cruzeiro. Propõe acrescentar um resumo com o que está incluído e o que é pago à parte. Testa-o nas propostas da semana e, se as dúvidas diminuírem, partilha o modelo com a equipa para todos o usarem.",
+    "naPratica": "A Fabiana repara que vários clientes perguntam se as bebidas e as gorjetas estão incluídas no orçamento do cruzeiro. Propõe acrescentar um resumo com o que está incluído e o que é pago à parte. Testa-o nas propostas da semana e, se as dúvidas diminuírem, partilha o modelo com a equipa para todos o usarem.\n\nAo preparar uma reserva, alguém da equipa verifica que um operador oferece um preço mais baixo para as mesmas condições ou que um fornecedor responde mais depressa a determinados pedidos. Quem deteta essa diferença partilha a informação com a equipa, para que, nas próximas reservas, todos saibam a quem vale a pena pedir cotação primeiro ou mais rápido.",
     "exemploValidado": true
   },
   {
