@@ -66,6 +66,37 @@ export type ParticipacaoInsert = Omit<
   guia_email?: string | null;
 };
 
+
+/* ---- Plataforma interna /equipa (ver supabase/equipa-schema.sql) ---- */
+
+export type EquipaVersaoRow = {
+  id: string;
+  rotulo: string;
+  data_rotulo: string;
+  notas: string | null;
+  ativa: boolean;
+  criada_em: string;
+};
+
+export type EquipaSeccaoRow = {
+  versao_id: string;
+  slug: string;
+  ordem: number;
+  titulo: string;
+  curto: string;
+  descricao: string;
+  icone: string;
+  estado: string;
+  estado_em: string;
+};
+
+export type EquipaBlocoRow = {
+  versao_id: string;
+  chave: string;
+  conteudo: unknown;
+  atualizado_em: string;
+};
+
 /**
  * Tipagem mínima do schema Supabase usada pelo cliente tipado. Mantém-se de
  * propósito pequena (só a tabela que a app usa) em vez de gerar o schema
@@ -86,6 +117,24 @@ export type Database = {
         Row: ParticipacaoRow;
         Insert: ParticipacaoInsert;
         Update: Partial<ParticipacaoRow>;
+        Relationships: [];
+      };
+      equipa_versoes: {
+        Row: EquipaVersaoRow;
+        Insert: Partial<EquipaVersaoRow> & Pick<EquipaVersaoRow, "rotulo" | "data_rotulo">;
+        Update: Partial<EquipaVersaoRow>;
+        Relationships: [];
+      };
+      equipa_seccoes: {
+        Row: EquipaSeccaoRow;
+        Insert: Partial<EquipaSeccaoRow> & Pick<EquipaSeccaoRow, "versao_id" | "slug">;
+        Update: Partial<EquipaSeccaoRow>;
+        Relationships: [];
+      };
+      equipa_blocos: {
+        Row: EquipaBlocoRow;
+        Insert: Partial<EquipaBlocoRow> & Pick<EquipaBlocoRow, "versao_id" | "chave">;
+        Update: Partial<EquipaBlocoRow>;
         Relationships: [];
       };
     };

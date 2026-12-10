@@ -4,16 +4,12 @@ import { CabecalhoPagina } from "@/components/equipa/CabecalhoPagina";
 import { ChecklistProjeto } from "@/components/equipa/ChecklistProjeto";
 import { Icone } from "@/components/equipa/Icone";
 import { ProximaSeccao } from "@/components/equipa/ProximaSeccao";
-import {
-  INDICADORES,
-  INDICADORES_NOTA,
-  PARTILHADAS,
-  PROCEDIMENTOS,
-} from "@/lib/equipa/conteudo";
+import { obterConteudo } from "@/lib/equipa/dados";
 
 export const metadata: Metadata = { title: "Como nos organizamos" };
 
-export default function Organizacao() {
+export default async function Organizacao() {
+  const { organizacao: o } = await obterConteudo();
   return (
     <>
       <CabecalhoPagina
@@ -29,10 +25,10 @@ export default function Organizacao() {
             <h2 id="indicadores" className="font-display text-3xl font-semibold text-azul-950">
               O que acompanhamos
             </h2>
-            <p className="mt-2 text-slate-700">{INDICADORES_NOTA}</p>
+            <p className="mt-2 text-slate-700">{o.indicadoresNota}</p>
           </Aparecer>
           <ul className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-5">
-            {INDICADORES.map((ind, i) => (
+            {o.indicadores.map((ind, i) => (
               <li key={ind.titulo}>
                 <Aparecer atraso={i * 0.06} className="h-full">
                   <div className="flex h-full flex-col items-center rounded-2xl bg-white p-5 text-center ring-1 ring-azul-100">
@@ -60,7 +56,7 @@ export default function Organizacao() {
             </p>
           </Aparecer>
           <ul className="mt-6 grid gap-3 md:grid-cols-3">
-            {PARTILHADAS.map((p, i) => (
+            {o.partilhadas.map((p, i) => (
               <li key={p.titulo}>
                 <Aparecer atraso={i * 0.06} className="h-full">
                   <article className="flex h-full flex-col rounded-2xl bg-white p-5 ring-1 ring-azul-100">
@@ -86,9 +82,9 @@ export default function Organizacao() {
               <h2 id="procedimentos" className="font-display text-3xl font-semibold text-azul-950">
                 Procedimentos de trabalho
               </h2>
-              <p className="mt-2 max-w-2xl text-slate-700">{PROCEDIMENTOS.texto}</p>
+              <p className="mt-2 max-w-2xl text-slate-700">{o.procedimentos.texto}</p>
               <ul className="mt-5 flex flex-wrap gap-2">
-                {PROCEDIMENTOS.tarefas.map((t) => (
+                {o.procedimentos.tarefas.map((t) => (
                   <li
                     key={t}
                     className="flex items-center gap-2 rounded-full bg-azul-50 px-4 py-2 text-sm font-semibold text-azul-900"
@@ -107,7 +103,7 @@ export default function Organizacao() {
 
         {/* Filtro dos 4 pontos */}
         <Aparecer>
-          <ChecklistProjeto />
+          <ChecklistProjeto filtro={o.filtroProjeto} />
         </Aparecer>
 
         <ProximaSeccao slug="organizacao" />

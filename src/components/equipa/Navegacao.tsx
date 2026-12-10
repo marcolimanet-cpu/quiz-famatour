@@ -5,18 +5,18 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { BrandLogo } from "@/components/BrandLogo";
-import { SECCOES, VERSAO_ATUAL } from "@/lib/equipa/conteudo";
+import type { Seccao, Versao } from "@/lib/equipa/conteudo";
 import { Icone } from "./Icone";
 
 function ativa(pathname: string, href: string) {
   return href === "/equipa" ? pathname === "/equipa" : pathname.startsWith(href);
 }
 
-function ListaLinks({ aoNavegar }: { aoNavegar?: () => void }) {
+function ListaLinks({ seccoes, aoNavegar }: { seccoes: Seccao[]; aoNavegar?: () => void }) {
   const pathname = usePathname();
   return (
     <ul className="space-y-1">
-      {SECCOES.map((s) => {
+      {seccoes.map((s) => {
         const on = ativa(pathname, s.href);
         return (
           <li key={s.slug}>
@@ -46,15 +46,15 @@ function ListaLinks({ aoNavegar }: { aoNavegar?: () => void }) {
   );
 }
 
-function Rodape() {
+function Rodape({ versao }: { versao: Versao }) {
   return (
     <p className="text-xs leading-relaxed text-azul-100/70">
-      Documento interno · {VERSAO_ATUAL.rotulo} · {VERSAO_ATUAL.data}
+      Documento interno · {versao.rotulo} · {versao.dataRotulo}
     </p>
   );
 }
 
-export function Navegacao() {
+export function Navegacao({ seccoes, versao }: { seccoes: Seccao[]; versao: Versao }) {
   const [aberto, setAberto] = useState(false);
 
   // O menu fecha ao tocar num link (aoNavegar) e com a tecla Esc.
@@ -80,9 +80,9 @@ export function Navegacao() {
           Plataforma da equipa
         </p>
         <nav aria-label="Secções" className="mt-8 flex-1 overflow-y-auto">
-          <ListaLinks />
+          <ListaLinks seccoes={seccoes} />
         </nav>
-        <Rodape />
+        <Rodape versao={versao} />
       </aside>
 
       {/* Telemóvel e tablet: barra superior + menu em ecrã inteiro */}
@@ -127,9 +127,9 @@ export function Navegacao() {
               </button>
             </div>
             <nav aria-label="Secções" className="mt-8 flex-1 overflow-y-auto">
-              <ListaLinks aoNavegar={() => setAberto(false)} />
+              <ListaLinks seccoes={seccoes} aoNavegar={() => setAberto(false)} />
             </nav>
-            <Rodape />
+            <Rodape versao={versao} />
           </motion.div>
         ) : null}
       </AnimatePresence>

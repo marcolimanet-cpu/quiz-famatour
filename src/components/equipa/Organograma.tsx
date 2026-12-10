@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { PESSOAS, pessoaPorSlug, type Pessoa } from "@/lib/equipa/conteudo";
+import { pessoaPorSlug } from "@/lib/equipa/ajudas";
+import type { Pessoa } from "@/lib/equipa/conteudo";
 import { Icone } from "./Icone";
 import styles from "./organograma.module.css";
 
@@ -49,21 +50,23 @@ function CartaoPessoa({
 
 function No({
   slug,
+  pessoas,
   aberto,
   aoAbrir,
 }: {
   slug: string;
+  pessoas: Pessoa[];
   aberto: string | null;
   aoAbrir: (slug: string) => void;
 }) {
-  const p = pessoaPorSlug(slug);
+  const p = pessoaPorSlug(pessoas, slug);
   return (
     <li>
       <CartaoPessoa p={p} ativo={aberto === p.slug} aoAbrir={aoAbrir} />
       {p.equipa.length > 0 ? (
         <ul>
           {p.equipa.map((filho) => (
-            <No key={filho} slug={filho} aberto={aberto} aoAbrir={aoAbrir} />
+            <No key={filho} slug={filho} pessoas={pessoas} aberto={aberto} aoAbrir={aoAbrir} />
           ))}
         </ul>
       ) : null}
@@ -168,16 +171,16 @@ function Ficha({ p, aoFechar }: { p: Pessoa; aoFechar: () => void }) {
   );
 }
 
-export function Organograma() {
+export function Organograma({ pessoas }: { pessoas: Pessoa[] }) {
   const [aberto, setAberto] = useState<string | null>(null);
   const aoFechar = () => setAberto(null);
-  const pessoa = aberto ? PESSOAS.find((p) => p.slug === aberto) : null;
+  const pessoa = aberto ? pessoas.find((p) => p.slug === aberto) : null;
 
   return (
     <div>
       <nav aria-label="Organograma da Famatour">
         <ul className={styles.arvore}>
-          <No slug="marco" aberto={aberto} aoAbrir={setAberto} />
+          <No slug="marco" pessoas={pessoas} aberto={aberto} aoAbrir={setAberto} />
         </ul>
       </nav>
 

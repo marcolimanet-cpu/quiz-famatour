@@ -4,11 +4,12 @@ import { CabecalhoPagina } from "@/components/equipa/CabecalhoPagina";
 import { EscadaDecisao } from "@/components/equipa/EscadaDecisao";
 import { Icone } from "@/components/equipa/Icone";
 import { ProximaSeccao } from "@/components/equipa/ProximaSeccao";
-import { DECISOES, REGRA_INFORMAR } from "@/lib/equipa/conteudo";
+import { obterConteudo } from "@/lib/equipa/dados";
 
 export const metadata: Metadata = { title: "Quem decide o quê" };
 
-export default function Autonomia() {
+export default async function Autonomia() {
+  const { decisoes, pessoas } = await obterConteudo();
   return (
     <>
       <CabecalhoPagina
@@ -50,7 +51,7 @@ export default function Autonomia() {
               </p>
             </li>
           </ul>
-          <p className="mt-4 text-[15px] leading-relaxed text-slate-700">{REGRA_INFORMAR}</p>
+          <p className="mt-4 text-[15px] leading-relaxed text-slate-700">{decisoes.regraInformar}</p>
         </Aparecer>
 
         <div className="mt-6 flex items-start gap-3 rounded-2xl border border-dashed border-dourado-500 bg-white px-5 py-4 text-[15px] leading-relaxed text-azul-950">
@@ -62,9 +63,9 @@ export default function Autonomia() {
         </div>
 
         <div className="mt-12 space-y-6">
-          {DECISOES.map((d, i) => (
+          {decisoes.tipos.map((d, i) => (
             <Aparecer key={d.slug} atraso={0.05 * (i % 2)}>
-              <EscadaDecisao d={d} />
+              <EscadaDecisao d={d} pessoas={pessoas} />
             </Aparecer>
           ))}
         </div>

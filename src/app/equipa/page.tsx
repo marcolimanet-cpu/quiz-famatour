@@ -4,12 +4,9 @@ import type { Metadata } from "next";
 import { Aparecer } from "@/components/equipa/Aparecer";
 import { Icone } from "@/components/equipa/Icone";
 import { SeloEstado } from "@/components/equipa/SeloEstado";
-import {
-  PENDENTES,
-  SECCOES,
-  VERSAO_ATUAL,
-  type NomeIcone,
-} from "@/lib/equipa/conteudo";
+import { formatarData } from "@/lib/equipa/ajudas";
+import { obterConteudo } from "@/lib/equipa/dados";
+import type { NomeIcone } from "@/lib/equipa/conteudo";
 
 export const metadata: Metadata = { title: "Início" };
 
@@ -37,9 +34,11 @@ const EM_2_MINUTOS: { n: string; icone: NomeIcone; titulo: string; texto: string
   },
 ];
 
-export default function Inicio() {
-  const totalPendentes = PENDENTES.reduce((n, g) => n + g.itens.length, 0);
-  const atalhos = SECCOES.filter((s) => s.slug !== "inicio");
+export default async function Inicio() {
+  const c = await obterConteudo();
+  const totalPendentes = c.pendentes.reduce((n, g) => n + g.itens.length, 0);
+  const atalhos = c.seccoes.filter((s) => s.slug !== "inicio");
+  const inicio = c.seccoes.find((s) => s.slug === "inicio");
 
   return (
     <>
@@ -66,8 +65,8 @@ export default function Inicio() {
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <SeloEstado
-              estado="em-validacao"
-              data={`${VERSAO_ATUAL.rotulo} · ${VERSAO_ATUAL.data}`}
+              estado={inicio?.estado ?? "em-validacao"}
+              data={`${c.versao.rotulo} · ${inicio ? formatarData(inicio.estadoEm) : c.versao.dataRotulo}`}
               escuro
             />
             <Link

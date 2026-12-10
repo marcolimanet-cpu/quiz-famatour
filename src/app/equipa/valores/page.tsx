@@ -3,11 +3,12 @@ import { Aparecer } from "@/components/equipa/Aparecer";
 import { CabecalhoPagina } from "@/components/equipa/CabecalhoPagina";
 import { Icone } from "@/components/equipa/Icone";
 import { ProximaSeccao } from "@/components/equipa/ProximaSeccao";
-import { VALORES } from "@/lib/equipa/conteudo";
+import { obterConteudo } from "@/lib/equipa/dados";
 
 export const metadata: Metadata = { title: "Valores" };
 
-export default function Valores() {
+export default async function Valores() {
+  const { valores } = await obterConteudo();
   return (
     <>
       <CabecalhoPagina
@@ -19,7 +20,7 @@ export default function Valores() {
 
       <div className="mx-auto max-w-5xl px-5 py-12 sm:px-8 sm:py-16">
         <ul className="grid gap-5 md:grid-cols-2">
-          {VALORES.map((v, i) => (
+          {valores.map((v, i) => (
             <li key={v.slug}>
               <Aparecer atraso={(i % 2) * 0.08} className="h-full">
                 <article className="flex h-full flex-col overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-azul-100">

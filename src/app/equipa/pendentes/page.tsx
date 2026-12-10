@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import { Aparecer } from "@/components/equipa/Aparecer";
 import { CabecalhoPagina } from "@/components/equipa/CabecalhoPagina";
 import { Icone } from "@/components/equipa/Icone";
-import { PENDENTES } from "@/lib/equipa/conteudo";
+import { obterConteudo } from "@/lib/equipa/dados";
 
 export const metadata: Metadata = { title: "Pendentes e validação" };
 
-export default function Pendentes() {
+export default async function Pendentes() {
+  const { pendentes: PENDENTES } = await obterConteudo();
   const total = PENDENTES.reduce((n, g) => n + g.itens.length, 0);
   return (
     <>

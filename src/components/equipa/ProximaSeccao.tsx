@@ -1,10 +1,12 @@
 import Link from "next/link";
-import { seccaoSeguinte } from "@/lib/equipa/conteudo";
+import { seccaoSeguinte } from "@/lib/equipa/ajudas";
+import { obterConteudo } from "@/lib/equipa/dados";
 import { Icone } from "./Icone";
 
 /** Botão "Continuar" no fim de cada página: guia a leitura em sequência. */
-export function ProximaSeccao({ slug }: { slug: string }) {
-  const s = seccaoSeguinte(slug);
+export async function ProximaSeccao({ slug }: { slug: string }) {
+  const c = await obterConteudo();
+  const s = seccaoSeguinte(c.seccoes, slug);
   if (!s) return null;
   return (
     <Link

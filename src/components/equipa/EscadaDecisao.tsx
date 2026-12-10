@@ -1,11 +1,12 @@
-import { pessoaPorSlug, type TipoDecisao } from "@/lib/equipa/conteudo";
+import { pessoaPorSlug } from "@/lib/equipa/ajudas";
+import type { Pessoa, TipoDecisao } from "@/lib/equipa/conteudo";
 import { Icone } from "./Icone";
 
 /**
  * Cada tipo de decisão é uma "escada": o primeiro degrau decide o que está
  * dentro das regras; quando passa o limite, sobe um degrau e pede aprovação.
  */
-export function EscadaDecisao({ d }: { d: TipoDecisao }) {
+export function EscadaDecisao({ d, pessoas }: { d: TipoDecisao; pessoas: Pessoa[] }) {
   return (
     <article className="rounded-3xl border border-azul-100 bg-white p-5 shadow-sm sm:p-7">
       <h3 className="flex items-center gap-3 font-display text-xl font-semibold text-azul-950">
@@ -17,7 +18,7 @@ export function EscadaDecisao({ d }: { d: TipoDecisao }) {
 
       <ol className="mt-6">
         {d.degraus.map((g, i) => {
-          const p = pessoaPorSlug(g.pessoa);
+          const p = pessoaPorSlug(pessoas, g.pessoa);
           const ultimo = i === d.degraus.length - 1;
           return (
             <li key={`${g.pessoa}-${i}`}>
@@ -48,7 +49,7 @@ export function EscadaDecisao({ d }: { d: TipoDecisao }) {
                   {!ultimo ? (
                     <p className="my-3 inline-flex items-center gap-2 rounded-full bg-dourado-100 px-3 py-1 text-xs font-semibold text-[#7a5614]">
                       <Icone nome="seta-cima" className="h-3.5 w-3.5" />
-                      Acima do limite, pede aprovação a {pessoaPorSlug(d.degraus[i + 1].pessoa).nome.split(" ")[0]}
+                      Acima do limite, pede aprovação a {pessoaPorSlug(pessoas, d.degraus[i + 1].pessoa).nome.split(" ")[0]}
                     </p>
                   ) : null}
                 </div>

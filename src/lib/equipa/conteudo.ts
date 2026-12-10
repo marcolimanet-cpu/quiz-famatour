@@ -18,34 +18,43 @@ export const ESTADOS: Record<Estado, { rotulo: string }> = {
   aprovado: { rotulo: "Aprovado" },
 };
 
-export const VERSAO_ATUAL = { rotulo: "v1", data: "dezembro de 2026" };
+export interface Versao {
+  rotulo: string;
+  /** Texto para mostrar, ex.: "dezembro de 2026". */
+  dataRotulo: string;
+}
 
-export type NomeIcone =
-  | "casa"
-  | "bussola"
-  | "estrela"
-  | "organograma"
-  | "balanca"
-  | "rota"
-  | "prancheta"
-  | "bandeira"
-  | "coracao"
-  | "lampada"
-  | "olho"
-  | "escudo"
-  | "equipa"
-  | "visto"
-  | "seta-direita"
-  | "seta-cima"
-  | "seta-baixo"
-  | "menu"
-  | "fechar"
-  | "vendas"
-  | "margem"
-  | "sorriso"
-  | "relogio"
-  | "cadeado"
-  | "alvo";
+const VERSAO_INICIAL: Versao = { rotulo: "v1", dataRotulo: "dezembro de 2026" };
+
+export const NOMES_ICONE = [
+  "casa",
+  "bussola",
+  "estrela",
+  "organograma",
+  "balanca",
+  "rota",
+  "prancheta",
+  "bandeira",
+  "coracao",
+  "lampada",
+  "olho",
+  "escudo",
+  "equipa",
+  "visto",
+  "seta-direita",
+  "seta-cima",
+  "seta-baixo",
+  "menu",
+  "fechar",
+  "vendas",
+  "margem",
+  "sorriso",
+  "relogio",
+  "cadeado",
+  "alvo",
+] as const;
+
+export type NomeIcone = (typeof NOMES_ICONE)[number];
 
 /* ----------------------------- Secções ----------------------------- */
 
@@ -57,9 +66,11 @@ export interface Seccao {
   descricao: string;
   icone: NomeIcone;
   estado: Estado;
+  /** Data (ISO) em que a secção entrou neste estado. */
+  estadoEm: string;
 }
 
-export const SECCOES: Seccao[] = [
+const SECCOES_BASE: Omit<Seccao, "estadoEm">[] = [
   {
     slug: "inicio",
     href: "/equipa",
@@ -134,21 +145,26 @@ export const SECCOES: Seccao[] = [
   },
 ];
 
-export function seccaoPorSlug(slug: string): Seccao {
-  const s = SECCOES.find((x) => x.slug === slug);
-  if (!s) throw new Error(`Secção desconhecida: ${slug}`);
-  return s;
-}
-
-/** Secção seguinte, para o botão "Continuar" no fim de cada página. */
-export function seccaoSeguinte(slug: string): Seccao | null {
-  const i = SECCOES.findIndex((x) => x.slug === slug);
-  return i >= 0 && i < SECCOES.length - 1 ? SECCOES[i + 1] : null;
-}
-
 /* ------------------------- Missão, visão, valores ------------------------- */
 
-export const MISSAO = {
+export interface ItemIcone {
+  icone: NomeIcone;
+  texto: string;
+}
+
+export interface Missao {
+  texto: string;
+  destaques: string[];
+  somos: ItemIcone[];
+  jornada: string[];
+}
+
+export interface Visao {
+  texto: string;
+  pilares: { icone: NomeIcone; titulo: string }[];
+}
+
+const MISSAO: Missao = {
   texto:
     "Ajudamos cada cliente a escolher a viagem certa e a vivê-la com confiança. Somos especialistas em cruzeiros, organizamos grupos acompanhados e criamos experiências próprias. Aconselhamos com base no que conhecemos e acompanhamos o cliente desde a primeira conversa até ao regresso.",
   destaques: [
@@ -157,20 +173,20 @@ export const MISSAO = {
     "Acompanhar da primeira conversa ao regresso",
   ],
   somos: [
-    { icone: "bussola" as NomeIcone, texto: "Especialistas em cruzeiros" },
-    { icone: "equipa" as NomeIcone, texto: "Grupos acompanhados" },
-    { icone: "estrela" as NomeIcone, texto: "Experiências próprias" },
+    { icone: "bussola", texto: "Especialistas em cruzeiros" },
+    { icone: "equipa", texto: "Grupos acompanhados" },
+    { icone: "estrela", texto: "Experiências próprias" },
   ],
   jornada: ["Primeira conversa", "A viagem", "O regresso"],
 };
 
-export const VISAO = {
+const VISAO: Visao = {
   texto:
     "Consolidar a Famatour como uma agência de referência em Portugal na venda de cruzeiros e na organização de viagens de grupo, reconhecida pela qualidade do aconselhamento, pela proximidade com os clientes e pelas experiências que cria.",
   pilares: [
-    { icone: "visto" as NomeIcone, titulo: "Qualidade do aconselhamento" },
-    { icone: "coracao" as NomeIcone, titulo: "Proximidade com os clientes" },
-    { icone: "estrela" as NomeIcone, titulo: "Experiências que criamos" },
+    { icone: "visto", titulo: "Qualidade do aconselhamento" },
+    { icone: "coracao", titulo: "Proximidade com os clientes" },
+    { icone: "estrela", titulo: "Experiências que criamos" },
   ],
 };
 
@@ -183,7 +199,7 @@ export interface Valor {
   naPratica: string;
 }
 
-export const VALORES: Valor[] = [
+const VALORES: Valor[] = [
   {
     slug: "espirito-de-equipa",
     titulo: "Espírito de equipa",
@@ -239,7 +255,7 @@ export interface Pessoa {
   equipa: string[];
 }
 
-export const PESSOAS: Pessoa[] = [
+const PESSOAS: Pessoa[] = [
   {
     slug: "marco",
     nome: "Marco Lima",
@@ -350,12 +366,6 @@ export const PESSOAS: Pessoa[] = [
   },
 ];
 
-export function pessoaPorSlug(slug: string): Pessoa {
-  const p = PESSOAS.find((x) => x.slug === slug);
-  if (!p) throw new Error(`Pessoa desconhecida: ${slug}`);
-  return p;
-}
-
 /* --------------------------- Quem decide o quê --------------------------- */
 
 export interface DegrauDecisao {
@@ -375,7 +385,7 @@ export interface TipoDecisao {
   nota?: string;
 }
 
-export const DECISOES: TipoDecisao[] = [
+const DECISOES: TipoDecisao[] = [
   {
     slug: "descontos",
     titulo: "Descontos e exceções comerciais",
@@ -492,7 +502,7 @@ export const DECISOES: TipoDecisao[] = [
   },
 ];
 
-export const REGRA_INFORMAR =
+const REGRA_INFORMAR: string =
   "Quem tem autonomia pode agir e informa a chefia quando o caso afeta outras áreas ou precisa de seguimento. Se a decisão ultrapassar um limite, prepara a solução e pede aprovação antes de comprometer a Famatour.";
 
 /* --------------------------- Decisões na prática --------------------------- */
@@ -516,7 +526,7 @@ export interface Cenario {
   resumo: string;
 }
 
-export const CENARIOS: Cenario[] = [
+const CENARIOS: Cenario[] = [
   {
     slug: "desconto",
     titulo: "Um cliente pede um desconto",
@@ -610,7 +620,7 @@ export const CENARIOS: Cenario[] = [
 
 /* ---------------------------- Como nos organizamos ---------------------------- */
 
-export const INDICADORES: { icone: NomeIcone; titulo: string }[] = [
+const INDICADORES: Indicador[] = [
   { icone: "vendas", titulo: "Vendas" },
   { icone: "margem", titulo: "Margem" },
   { icone: "sorriso", titulo: "Satisfação do cliente" },
@@ -618,8 +628,23 @@ export const INDICADORES: { icone: NomeIcone; titulo: string }[] = [
   { icone: "cadeado", titulo: "Autonomia da equipa" },
 ];
 
-export const INDICADORES_NOTA =
+const INDICADORES_NOTA: string =
   "Rever os resultados com regularidade e atribuir responsáveis às ações de melhoria.";
+
+export interface Indicador {
+  icone: NomeIcone;
+  titulo: string;
+}
+
+export interface Procedimentos {
+  texto: string;
+  tarefas: string[];
+}
+
+export interface FiltroProjeto {
+  titulo: string;
+  perguntas: ItemIcone[];
+}
 
 export interface Partilhada {
   titulo: string;
@@ -628,7 +653,7 @@ export interface Partilhada {
   responsavel: string;
 }
 
-export const PARTILHADAS: Partilhada[] = [
+const PARTILHADAS: Partilhada[] = [
   {
     titulo: "Conteúdos",
     texto:
@@ -649,19 +674,19 @@ export const PARTILHADAS: Partilhada[] = [
   },
 ];
 
-export const PROCEDIMENTOS = {
+const PROCEDIMENTOS: Procedimentos = {
   texto:
     "Registar quem assegura cada tarefa de rotina. Identificar quem recebe cada processo, em que prazo e com que informação.",
   tarefas: ["Chamadas", "Documentação", "Consumíveis", "Marcação de formações"],
 };
 
-export const FILTRO_PROJETO = {
+const FILTRO_PROJETO: FiltroProjeto = {
   titulo: "Antes de avançar com um novo projeto",
   perguntas: [
-    { icone: "alvo" as NomeIcone, texto: "Reforça a nossa especialização?" },
-    { icone: "vendas" as NomeIcone, texto: "Existe procura?" },
-    { icone: "margem" as NomeIcone, texto: "Tem margem?" },
-    { icone: "escudo" as NomeIcone, texto: "A equipa consegue entregá-lo com qualidade?" },
+    { icone: "alvo", texto: "Reforça a nossa especialização?" },
+    { icone: "vendas", texto: "Existe procura?" },
+    { icone: "margem", texto: "Tem margem?" },
+    { icone: "escudo", texto: "A equipa consegue entregá-lo com qualidade?" },
   ],
 };
 
@@ -679,7 +704,7 @@ export interface GrupoPendentes {
   itens: Pendente[];
 }
 
-export const PENDENTES: GrupoPendentes[] = [
+const PENDENTES: GrupoPendentes[] = [
   {
     titulo: "Limites de decisão por aprovar",
     icone: "balanca",
@@ -743,3 +768,75 @@ export const PENDENTES: GrupoPendentes[] = [
     ],
   },
 ];
+
+/* ------------------------- Conteúdo completo ------------------------- */
+
+export interface Organizacao {
+  indicadores: Indicador[];
+  indicadoresNota: string;
+  partilhadas: Partilhada[];
+  procedimentos: Procedimentos;
+  filtroProjeto: FiltroProjeto;
+}
+
+export interface Decisoes {
+  tipos: TipoDecisao[];
+  regraInformar: string;
+}
+
+/** Os blocos que vivem na base de dados (tabela equipa_blocos). */
+export interface BlocosEquipa {
+  missao: Missao;
+  visao: Visao;
+  valores: Valor[];
+  pessoas: Pessoa[];
+  decisoes: Decisoes;
+  cenarios: Cenario[];
+  organizacao: Organizacao;
+  pendentes: GrupoPendentes[];
+}
+
+export const CHAVES_BLOCOS = [
+  "missao",
+  "visao",
+  "valores",
+  "pessoas",
+  "decisoes",
+  "cenarios",
+  "organizacao",
+  "pendentes",
+] as const satisfies readonly (keyof BlocosEquipa)[];
+
+export interface ConteudoEquipa extends BlocosEquipa {
+  versao: Versao;
+  seccoes: Seccao[];
+  /** De onde vieram os dados: útil para avisar quando é só o conteúdo de arranque. */
+  origem: "base-de-dados" | "ficheiro";
+}
+
+const ESTADO_EM_INICIAL = "2026-12-10T00:00:00+00:00";
+
+/**
+ * Conteúdo de arranque (v1). Serve de "seed" para a base de dados
+ * (npm run equipa:seed) e de rede de segurança se a base de dados não
+ * estiver disponível.
+ */
+export const CONTEUDO_INICIAL: ConteudoEquipa = {
+  versao: VERSAO_INICIAL,
+  seccoes: SECCOES_BASE.map((s) => ({ ...s, estadoEm: ESTADO_EM_INICIAL })),
+  missao: MISSAO,
+  visao: VISAO,
+  valores: VALORES,
+  pessoas: PESSOAS,
+  decisoes: { tipos: DECISOES, regraInformar: REGRA_INFORMAR },
+  cenarios: CENARIOS,
+  organizacao: {
+    indicadores: INDICADORES,
+    indicadoresNota: INDICADORES_NOTA,
+    partilhadas: PARTILHADAS,
+    procedimentos: PROCEDIMENTOS,
+    filtroProjeto: FILTRO_PROJETO,
+  },
+  pendentes: PENDENTES,
+  origem: "ficheiro",
+};

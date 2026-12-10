@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { CENARIOS, pessoaPorSlug, type Passo } from "@/lib/equipa/conteudo";
+import { pessoaPorSlug } from "@/lib/equipa/ajudas";
+import type { Cenario, Passo, Pessoa } from "@/lib/equipa/conteudo";
 import { Icone } from "./Icone";
 
 const ESTILO_PASSO: Record<Passo["tipo"], { cartao: string; etiqueta: string; rotulo: string }> = {
@@ -23,8 +24,8 @@ const ESTILO_PASSO: Record<Passo["tipo"], { cartao: string; etiqueta: string; ro
   },
 };
 
-function CartaoPasso({ p, indice }: { p: Passo; indice: number }) {
-  const pessoa = pessoaPorSlug(p.pessoa);
+function CartaoPasso({ p, pessoas, indice }: { p: Passo; pessoas: Pessoa[]; indice: number }) {
+  const pessoa = pessoaPorSlug(pessoas, p.pessoa);
   const e = ESTILO_PASSO[p.tipo];
   return (
     <motion.li
@@ -64,14 +65,15 @@ function CartaoPasso({ p, indice }: { p: Passo; indice: number }) {
   );
 }
 
-export function Cenarios() {
-  const [ativo, setAtivo] = useState(CENARIOS[0].slug);
-  const c = CENARIOS.find((x) => x.slug === ativo) ?? CENARIOS[0];
+export function Cenarios({ cenarios, pessoas }: { cenarios: Cenario[]; pessoas: Pessoa[] }) {
+  const [ativo, setAtivo] = useState(cenarios[0]?.slug);
+  const c = cenarios.find((x) => x.slug === ativo) ?? cenarios[0];
+  if (!c) return null;
 
   return (
     <div>
       <div role="tablist" aria-label="Situações" className="grid gap-3 sm:grid-cols-3">
-        {CENARIOS.map((x) => {
+        {cenarios.map((x) => {
           const on = x.slug === ativo;
           return (
             <button
@@ -122,7 +124,7 @@ export function Cenarios() {
 
             <ol className="mx-auto mt-7 max-w-xl">
               {c.passos.map((p, i) => (
-                <CartaoPasso key={`${c.slug}-${i}`} p={p} indice={i} />
+                <CartaoPasso key={`${c.slug}-${i}`} p={p} pessoas={pessoas} indice={i} />
               ))}
             </ol>
 

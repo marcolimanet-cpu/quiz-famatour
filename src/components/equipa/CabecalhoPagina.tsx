@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { seccaoPorSlug, VERSAO_ATUAL } from "@/lib/equipa/conteudo";
+import { formatarData, seccaoPorSlug } from "@/lib/equipa/ajudas";
+import { obterConteudo } from "@/lib/equipa/dados";
 import { SeloEstado } from "./SeloEstado";
 import { Icone } from "./Icone";
 
@@ -11,8 +12,9 @@ interface CabecalhoPaginaProps {
 }
 
 /** Faixa azul-marinho no topo de cada secção, como nos PDFs originais. */
-export function CabecalhoPagina({ slug, titulo, subtitulo, imagem }: CabecalhoPaginaProps) {
-  const s = seccaoPorSlug(slug);
+export async function CabecalhoPagina({ slug, titulo, subtitulo, imagem }: CabecalhoPaginaProps) {
+  const c = await obterConteudo();
+  const s = seccaoPorSlug(c.seccoes, slug);
   return (
     <header className="relative overflow-hidden bg-azul-950 text-white">
       {imagem ? (
@@ -41,7 +43,7 @@ export function CabecalhoPagina({ slug, titulo, subtitulo, imagem }: CabecalhoPa
         <div className="mt-6">
           <SeloEstado
             estado={s.estado}
-            data={`${VERSAO_ATUAL.rotulo} · ${VERSAO_ATUAL.data}`}
+            data={`${c.versao.rotulo} · ${formatarData(s.estadoEm)}`}
             escuro
           />
         </div>

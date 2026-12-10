@@ -1,16 +1,16 @@
 "use client";
 
 import { useState } from "react";
-import { FILTRO_PROJETO } from "@/lib/equipa/conteudo";
+import type { FiltroProjeto } from "@/lib/equipa/conteudo";
 import { Icone } from "./Icone";
 
 /**
  * Ferramenta de pensamento: não guarda nada. Serve para a equipa testar uma
  * ideia contra os 4 pontos antes de gastar tempo nela.
  */
-export function ChecklistProjeto() {
+export function ChecklistProjeto({ filtro }: { filtro: FiltroProjeto }) {
   const [respostas, setRespostas] = useState<(boolean | null)[]>(
-    FILTRO_PROJETO.perguntas.map(() => null)
+    filtro.perguntas.map(() => null)
   );
 
   const responder = (i: number, valor: boolean) =>
@@ -18,7 +18,7 @@ export function ChecklistProjeto() {
 
   const tudo = respostas.every((r) => r !== null);
   const sims = respostas.filter((r) => r === true).length;
-  const falhas = FILTRO_PROJETO.perguntas.filter((_, i) => respostas[i] === false);
+  const falhas = filtro.perguntas.filter((_, i) => respostas[i] === false);
 
   return (
     <div className="rounded-3xl bg-azul-950 p-5 text-white sm:p-8">
@@ -26,12 +26,12 @@ export function ChecklistProjeto() {
         Foco estratégico
       </p>
       <h3 className="mt-2 font-display text-2xl font-semibold sm:text-3xl">
-        {FILTRO_PROJETO.titulo}
+        {filtro.titulo}
       </h3>
       <p className="mt-2 text-azul-100">Pensa numa ideia nova e responde. Não fica guardado.</p>
 
       <ul className="mt-6 space-y-3">
-        {FILTRO_PROJETO.perguntas.map((q, i) => (
+        {filtro.perguntas.map((q, i) => (
           <li
             key={q.texto}
             className="flex flex-col gap-3 rounded-2xl bg-white/5 p-4 sm:flex-row sm:items-center sm:justify-between"
@@ -73,10 +73,10 @@ export function ChecklistProjeto() {
 
       <div aria-live="polite" className="mt-6 min-h-16">
         {tudo ? (
-          sims === 4 ? (
+          sims === filtro.perguntas.length ? (
             <p className="flex items-center gap-3 rounded-2xl bg-emerald-500/15 px-5 py-4 font-semibold text-emerald-200">
               <Icone nome="visto" className="h-6 w-6 shrink-0" />
-              Quatro em quatro. Faz sentido avançar.
+              Todas respondidas com “sim”. Faz sentido avançar.
             </p>
           ) : (
             <div className="rounded-2xl bg-dourado-500/15 px-5 py-4 text-dourado-100">
@@ -90,7 +90,7 @@ export function ChecklistProjeto() {
           )
         ) : (
           <p className="text-sm text-azul-100/80">
-            {respostas.filter((r) => r !== null).length} de 4 respondidas.
+            {respostas.filter((r) => r !== null).length} de {filtro.perguntas.length} respondidas.
           </p>
         )}
       </div>

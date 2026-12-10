@@ -36,6 +36,26 @@ A app só acede à base de dados a partir do servidor (Server Actions e Route
 Handlers) com a service role key — nunca há acesso à BD a partir do browser,
 por isso não há RLS por policies a configurar nem chave anon em lado nenhum.
 
+## Plataforma interna da equipa (/equipa)
+
+Área interna com a Missão, Visão e Valores e o Modelo de Direção e Autonomia
+(v1, dezembro de 2026). Não aparece em pesquisas (`noindex`).
+
+O conteúdo vive na base de dados e é lido a cada pedido. Para o ligar:
+
+1. No SQL Editor do Supabase, corre `supabase/equipa-schema.sql` e depois
+   `supabase/equipa-seed.sql`. Ambos podem ser corridos mais do que uma vez sem
+   estragar edições já feitas.
+2. Pronto: usa as mesmas variáveis `SUPABASE_URL` e `SUPABASE_SERVICE_ROLE_KEY`
+   do quiz.
+
+Enquanto o passo 1 não for feito (ou se o JSON de algum bloco for inválido), a
+plataforma mostra o conteúdo de arranque e avisa no rodapé, em vez de falhar.
+
+Para mudar o conteúdo de arranque: edita `src/lib/equipa/conteudo.ts` e corre
+`npm run equipa:seed` para regenerar `supabase/equipa-seed.sql`. Os esquemas de
+validação estão em `src/lib/equipa/esquemas.ts`.
+
 ## Variáveis de ambiente
 
 Ver `.env.example` para a lista completa e comentada. Resumo:

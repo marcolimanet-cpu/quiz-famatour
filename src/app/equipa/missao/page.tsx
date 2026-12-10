@@ -4,11 +4,12 @@ import { Aparecer } from "@/components/equipa/Aparecer";
 import { CabecalhoPagina } from "@/components/equipa/CabecalhoPagina";
 import { Icone } from "@/components/equipa/Icone";
 import { ProximaSeccao } from "@/components/equipa/ProximaSeccao";
-import { MISSAO, VISAO } from "@/lib/equipa/conteudo";
+import { obterConteudo } from "@/lib/equipa/dados";
 
 export const metadata: Metadata = { title: "Missão e Visão" };
 
-export default function Missao() {
+export default async function Missao() {
+  const { missao: MISSAO, visao: VISAO } = await obterConteudo();
   return (
     <>
       <CabecalhoPagina
