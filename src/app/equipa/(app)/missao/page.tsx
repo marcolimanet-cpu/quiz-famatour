@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { Aparecer } from "@/components/equipa/Aparecer";
 import { CabecalhoPagina } from "@/components/equipa/CabecalhoPagina";
 import { Icone } from "@/components/equipa/Icone";
+import { RegistoLeitura } from "@/components/equipa/RegistoLeitura";
 import { ProximaSeccao } from "@/components/equipa/ProximaSeccao";
 import { obterConteudo } from "@/lib/equipa/dados";
 
@@ -128,6 +129,7 @@ export default async function Missao() {
           <p className="mt-3 leading-relaxed text-slate-700">{VISAO.texto}</p>
         </details>
 
+        <RegistoLeitura slug="missao" />
         <ProximaSeccao slug="missao" />
       </div>
     </>

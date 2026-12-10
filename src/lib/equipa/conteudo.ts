@@ -19,6 +19,8 @@ export const ESTADOS: Record<Estado, { rotulo: string }> = {
 };
 
 export interface Versao {
+  /** Só existe quando vem da base de dados; sem isto não há registo de leituras. */
+  id?: string;
   rotulo: string;
   /** Texto para mostrar, ex.: "dezembro de 2026". */
   dataRotulo: string;
@@ -372,8 +374,10 @@ export interface DegrauDecisao {
   pessoa: string; // slug
   /** O que esta pessoa decide neste tipo de decisão. */
   decide: string;
-  /** Limite que ainda não está aprovado → mostra "A definir". */
+  /** Este degrau tem um limite (de valor) associado. */
   limiteADefinir?: boolean;
+  /** Valor aprovado do limite, ex.: "500 €". Sem valor, mostra "A definir". */
+  limite?: string;
 }
 
 export interface TipoDecisao {
@@ -696,6 +700,8 @@ export interface Pendente {
   titulo: string;
   detalhe: string;
   quemDecide: string;
+  /** Já foi aprovado e deixa de contar como pendente. */
+  aprovado?: boolean;
 }
 
 export interface GrupoPendentes {

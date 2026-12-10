@@ -97,6 +97,37 @@ export type EquipaBlocoRow = {
   atualizado_em: string;
 };
 
+export type EquipaMembroRow = {
+  email: string;
+  nome: string;
+  pessoa_slug: string | null;
+  admin: boolean;
+  ativo: boolean;
+  criado_em: string;
+};
+
+export type EquipaLeituraRow = {
+  versao_id: string;
+  seccao_slug: string;
+  email: string;
+  lido_em: string;
+};
+
+export type EquipaValidacaoRow = {
+  versao_id: string;
+  pessoa_slug: string;
+  email: string;
+  validado_em: string;
+};
+
+export type EquipaHistoricoRow = {
+  id: number;
+  em: string;
+  email: string;
+  acao: string;
+  detalhe: Record<string, unknown>;
+};
+
 /**
  * Tipagem mínima do schema Supabase usada pelo cliente tipado. Mantém-se de
  * propósito pequena (só a tabela que a app usa) em vez de gerar o schema
@@ -137,8 +168,39 @@ export type Database = {
         Update: Partial<EquipaBlocoRow>;
         Relationships: [];
       };
+      equipa_membros: {
+        Row: EquipaMembroRow;
+        Insert: Partial<EquipaMembroRow> & Pick<EquipaMembroRow, "email" | "nome">;
+        Update: Partial<EquipaMembroRow>;
+        Relationships: [];
+      };
+      equipa_leituras: {
+        Row: EquipaLeituraRow;
+        Insert: Partial<EquipaLeituraRow> &
+          Pick<EquipaLeituraRow, "versao_id" | "seccao_slug" | "email">;
+        Update: Partial<EquipaLeituraRow>;
+        Relationships: [];
+      };
+      equipa_validacoes: {
+        Row: EquipaValidacaoRow;
+        Insert: Partial<EquipaValidacaoRow> &
+          Pick<EquipaValidacaoRow, "versao_id" | "pessoa_slug" | "email">;
+        Update: Partial<EquipaValidacaoRow>;
+        Relationships: [];
+      };
+      equipa_historico: {
+        Row: EquipaHistoricoRow;
+        Insert: Partial<EquipaHistoricoRow> & Pick<EquipaHistoricoRow, "email" | "acao">;
+        Update: Partial<EquipaHistoricoRow>;
+        Relationships: [];
+      };
     };
     Views: Record<string, never>;
-    Functions: Record<string, never>;
+    Functions: {
+      equipa_publicar_versao: {
+        Args: { p_rotulo: string; p_data_rotulo: string; p_notas: string; p_email: string };
+        Returns: string;
+      };
+    };
   };
 };

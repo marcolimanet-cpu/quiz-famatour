@@ -6,6 +6,7 @@ import {
 import { ESQUEMAS_BLOCOS, SeccaoSchema } from "./esquemas";
 
 export interface LinhaVersao {
+  id: string;
   rotulo: string;
   data_rotulo: string;
 }
@@ -80,7 +81,7 @@ export function montarConteudo(
   }
 
   return {
-    versao: { rotulo: versao.rotulo, dataRotulo: versao.data_rotulo },
+    versao: { id: versao.id, rotulo: versao.rotulo, dataRotulo: versao.data_rotulo },
     seccoes: seccoesOk,
     ...(lidos as BlocosEquipa),
     origem: "base-de-dados",

@@ -3,6 +3,7 @@ import { connection } from "next/server";
 import { supabaseServidor } from "@/lib/supabase/server";
 import { CONTEUDO_INICIAL, type ConteudoEquipa } from "./conteudo";
 import { montarConteudo } from "./montar";
+import { exigirMembro } from "./sessao";
 
 /**
  * Lê o conteúdo da plataforma da equipa (versão ativa) da base de dados.
@@ -12,12 +13,16 @@ import { montarConteudo } from "./montar";
  * regista o motivo no log. O rodapé avisa quando isto acontece, para ninguém
  * pensar que está a ver dados editados quando não está.
  *
+ * Só devolve conteúdo a membros com sessão válida: a verificação está aqui,
+ * junto dos dados, e não só no layout (que não volta a correr a cada navegação).
+ *
  * `cache` evita repetir a leitura dentro do mesmo pedido (layout + página).
  */
 export const obterConteudo = cache(async (): Promise<ConteudoEquipa> => {
   // Sem isto o Next pré-renderiza a página no build e o conteúdo ficaria
   // congelado até ao próximo deploy.
   await connection();
+  await exigirMembro(); // fora do try: o redirect não pode ser apanhado
 
   if (!process.env.SUPABASE_URL || !process.env.SUPABASE_SERVICE_ROLE_KEY) {
     return CONTEUDO_INICIAL;
