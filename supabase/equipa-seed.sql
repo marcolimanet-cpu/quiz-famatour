@@ -110,7 +110,8 @@ select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$),
     "titulo": "Transparência e responsabilidade",
     "icone": "olho",
     "descricao": "Explicamos preços, condições e limitações com clareza. Quando surge um erro, comunicamo-lo cedo, assumimos a resolução e acompanhamos o caso até ficar fechado.",
-    "naPratica": "A companhia troca cabines com varanda por exteriores. O cliente sabe logo, já com alternativas na mão, e alguém acompanha o caso até ficar resolvido."
+    "naPratica": "Um casal pede à Fabiana um orçamento para um cruzeiro nas Caraíbas. Na proposta, ela discrimina o preço de tudo o que está incluído e do que não está incluído e é relevante. Explica as datas de pagamento e as condições de cancelamento. Assim, o cliente sabe quanto vai pagar e em que condições, antes de decidir.\n\nAo conferir uma reserva, a Rafaela deteta que o transfer de um cliente não foi reservado. Assim que se apercebe, liga ao cliente, assume o erro e informa que o valor do transfer é 100 €. O mesmo vale para a validade do passaporte: se a detetarmos depois de a reserva estar feita, é obrigatório ligar ao cliente e dizer: ‘O seu passaporte tem menos de 6 meses de validade, aconselhamos a que tire um novo.’",
+    "exemploValidado": true
   },
   {
     "slug": "paixao-com-rigor",
