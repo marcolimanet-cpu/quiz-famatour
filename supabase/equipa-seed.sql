@@ -118,7 +118,8 @@ select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$),
     "titulo": "Paixão com rigor",
     "icone": "escudo",
     "descricao": "Conhecemos o que vendemos, confirmamos os detalhes antes de prometer e aconselhamos de acordo com o perfil de cada cliente.",
-    "naPratica": "Antes de dizer ‘sim’ a um cliente, confirmam-se a categoria da cabine, as condições e o preço final. O entusiasmo vem depois da confirmação, não antes."
+    "naPratica": "Uma família pede à Rafaela um cruzeiro num navio barato que viu nas redes sociais. Ao conversar com os pais, ela percebe que o navio não tem atividades adequadas para os filhos. Antes de fazer a reserva, explica com cuidado que aquele navio não é o indicado para aquela família. O mesmo se aplica a um itinerário que não deve ser feito numa determinada data.\n\nUm casal com dificuldades de locomoção quer fazer um cruzeiro pelas ilhas gregas. Antes de recomendar o itinerário, confirma-se com a companhia se há uma cabine adaptada disponível e explica-se ao casal que o itinerário implica algumas caminhadas.",
+    "exemploValidado": true
   }
 ]$equipa$::jsonb
 on conflict (versao_id, chave) do nothing;
