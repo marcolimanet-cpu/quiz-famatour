@@ -207,7 +207,7 @@ const VALORES: Valor[] = [
     descricao:
       "Partilhamos informação, ajudamos a resolver problemas e garantimos que cada processo tem um responsável claro.",
     naPratica:
-      "Uma cliente da Fabiana entra num grupo da Vera. A Fabiana não ‘passa o assunto’: mantém o contacto e partilha o que sabe com a Vera, antes de a cliente ter de repetir tudo.",
+      "A Constança repara que o prazo de pagamento de uma reserva da Carolina está a acabar. Não assume que ‘alguém já viu’: avisa a Carolina de imediato e ficam a saber quem trata do quê. O problema não rebenta na véspera.",
   },
   {
     slug: "iniciativa-e-melhoria",
