@@ -132,14 +132,12 @@ select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$),
     "iniciais": "ML",
     "cargo": "CEO",
     "reportaA": null,
-    "dirige": "Daniela Ferreira, Vera Coelho e Constança Almeida.",
+    "dirige": "Daniela Ferreira.",
     "funcoes": "Lidera a estratégia, os investimentos e as parcerias. Define os objetivos da empresa, os limites de decisão da equipa e o posicionamento das marcas.",
     "podeDecidir": "Alterações estruturais, contratações, investimentos fora do orçamento e compromissos acima da autonomia da Daniela. Comissões, exclusividades e mudanças ao modelo de parceria. Política de preços e margens.",
-    "pedeAprovacao": "Ninguém acima. Quando uma decisão passa o nível da Daniela, ou o limite da Vera ou da Constança, decide o Marco.",
+    "pedeAprovacao": "Ninguém acima. Quando uma decisão passa o nível da Daniela, decide o Marco.",
     "equipa": [
-      "daniela",
-      "vera",
-      "constanca"
+      "daniela"
     ]
   },
   {
@@ -148,12 +146,14 @@ select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$),
     "iniciais": "DF",
     "cargo": "Diretora de Operações e Qualidade",
     "reportaA": "Marco Lima",
-    "dirige": "Rafaela. Acompanha a operação e a qualidade de todas as áreas.",
+    "dirige": "Rafaela, Vera e Constança. Coordena a operação das três áreas.",
     "funcoes": "Acompanha prazos, satisfação dos clientes e erros recorrentes. Garante a aplicação dos procedimentos e resolve bloqueios entre áreas.",
     "podeDecidir": "Define prioridades, redistribui recursos, aprova procedimentos e decide como resolver falhas de serviço. Autoriza correções e compensações até ao seu limite.",
     "pedeAprovacao": "Ao Marco: alterações estruturais, contratações, investimentos fora do orçamento e compromissos acima da autonomia da Daniela.",
     "equipa": [
-      "rafaela"
+      "rafaela",
+      "vera",
+      "constanca"
     ]
   },
   {
@@ -176,11 +176,11 @@ select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$),
     "nome": "Vera Coelho",
     "iniciais": "VC",
     "cargo": "Diretora de Viagens de Grupo",
-    "reportaA": "Marco Lima",
+    "reportaA": "Daniela Ferreira",
     "dirige": "As pessoas que a Daniela afeta a cada grupo e os responsáveis pelo acompanhamento da viagem.",
     "funcoes": "Desenha programas, pede cotações, negoceia com fornecedores e organiza reservas, documentação, logística e acompanhamento.",
     "podeDecidir": "Ajusta horários, fornecedores e detalhes do programa dentro do orçamento e das condições aprovadas, respeitando o compromisso com o cliente.",
-    "pedeAprovacao": "Ao Marco: alterações relevantes, compensações acima do limite da Vera e compromissos acima da sua autonomia.",
+    "pedeAprovacao": "À Daniela: alterações relevantes, compensações acima do limite da Vera e compromissos dentro da autonomia da Daniela. Acima desse nível, decide o Marco.",
     "equipa": []
   },
   {
@@ -188,11 +188,11 @@ select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$),
     "nome": "Constança Almeida",
     "iniciais": "CA",
     "cargo": "Diretora de Desenvolvimento e Expansão dos Embaixadores CruiseLovers",
-    "reportaA": "Marco Lima",
+    "reportaA": "Daniela Ferreira",
     "dirige": "A atividade e o desenvolvimento da rede de embaixadores.",
     "funcoes": "Recruta e integra embaixadores, organiza a formação inicial e acompanha a atividade da rede. A Rafaela define como o comercial recebe e trata os pedidos da rede.",
     "podeDecidir": "Seleciona candidatos segundo os critérios aprovados e define o calendário de recrutamento dentro do plano.",
-    "pedeAprovacao": "Ao Marco: iniciativas fora do plano ou do orçamento, comissões, exclusividades e mudanças ao modelo de parceria.",
+    "pedeAprovacao": "À Daniela: iniciativas fora do plano ou do orçamento. Ao Marco, através da Daniela: comissões, exclusividades e mudanças ao modelo de parceria.",
     "equipa": []
   },
   {
@@ -263,12 +263,12 @@ select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$),
         },
         {
           "pessoa": "daniela",
-          "decide": "Autoriza correções e compensações nas restantes áreas até ao seu limite.",
+          "decide": "Autoriza correções e compensações até ao seu limite.",
           "limiteADefinir": true
         },
         {
           "pessoa": "marco",
-          "decide": "Decide o que ultrapassa a autonomia da Vera e da Daniela."
+          "decide": "Decide o que ultrapassa a autonomia da Daniela."
         }
       ],
       "nota": "Pedidos de rotina: a Fabiana resolve-os dentro das condições contratadas e pede correções. Em falhas de serviço, custos extraordinários ou casos que abranjam várias áreas, envolve a Daniela."
@@ -283,8 +283,13 @@ select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$),
           "decide": "Ajusta horários, fornecedores e detalhes do programa dentro do orçamento e das condições aprovadas."
         },
         {
+          "pessoa": "daniela",
+          "decide": "Aprova alterações relevantes e compromissos dentro da sua autonomia.",
+          "limiteADefinir": true
+        },
+        {
           "pessoa": "marco",
-          "decide": "Aprova alterações relevantes e compromissos acima da autonomia da Vera."
+          "decide": "Decide acima do nível da Daniela."
         }
       ],
       "nota": "Ainda por definir: quem pode aprovar depósitos, bloqueios de cabines e outros compromissos financeiros."
@@ -318,8 +323,12 @@ select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$),
           "decide": "Seleciona candidatos segundo os critérios aprovados e define o calendário de recrutamento dentro do plano."
         },
         {
+          "pessoa": "daniela",
+          "decide": "Aprova iniciativas fora do plano ou do orçamento."
+        },
+        {
           "pessoa": "marco",
-          "decide": "Decide sobre iniciativas fora do plano ou do orçamento, comissões, exclusividades e mudanças ao modelo de parceria."
+          "decide": "Decide sobre comissões, exclusividades e mudanças ao modelo de parceria (através da Daniela)."
         }
       ]
     }
@@ -385,13 +394,13 @@ select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$),
         "texto": "Segue com a solução dentro da sua autonomia."
       },
       {
-        "pessoa": "marco",
+        "pessoa": "daniela",
         "tipo": "decisao",
         "ramo": "Sim",
         "texto": "Decide o que a Famatour pode assumir."
       }
     ],
-    "resumo": "A Vera negoceia e propõe. Se o compromisso com o cliente muda, quem decide é o Marco."
+    "resumo": "A Vera negoceia e propõe. Se o compromisso com o cliente muda, quem decide é a Daniela."
   },
   {
     "slug": "dois-processos",
@@ -525,7 +534,7 @@ select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$),
     "itens": [
       {
         "titulo": "Linhas de reporte",
-        "detalhe": "Confirmar que a Daniela, a Vera e a Constança reportam ao Marco, e a Carolina e a Fabiana à Rafaela. Cada pessoa valida o seu cargo.",
+        "detalhe": "Validar a chefia direta da Carolina e da Fabiana e a linha de reporte da Constança. Cada pessoa valida o seu cargo.",
         "quemDecide": "Cada pessoa, com o Marco"
       },
       {
