@@ -268,14 +268,14 @@ const PESSOAS: Pessoa[] = [
     iniciais: "ML",
     cargo: "CEO",
     reportaA: null,
-    dirige: "Daniela Ferreira.",
+    dirige: "Daniela Ferreira, Vera Coelho e Constança Almeida.",
     funcoes:
       "Lidera a estratégia, os investimentos e as parcerias. Define os objetivos da empresa, os limites de decisão da equipa e o posicionamento das marcas.",
     podeDecidir:
       "Alterações estruturais, contratações, investimentos fora do orçamento e compromissos acima da autonomia da Daniela. Comissões, exclusividades e mudanças ao modelo de parceria. Política de preços e margens.",
     pedeAprovacao:
-      "Ninguém acima. Quando uma decisão passa o nível da Daniela, decide o Marco.",
-    equipa: ["daniela"],
+      "Ninguém acima. Quando uma decisão passa o nível da Daniela, ou o limite da Vera ou da Constança, decide o Marco.",
+    equipa: ["daniela", "vera", "constanca"],
   },
   {
     slug: "daniela",
@@ -283,14 +283,14 @@ const PESSOAS: Pessoa[] = [
     iniciais: "DF",
     cargo: "Diretora de Operações e Qualidade",
     reportaA: "Marco Lima",
-    dirige: "Rafaela, Vera e Constança. Coordena a operação das três áreas.",
+    dirige: "Rafaela. Acompanha a operação e a qualidade de todas as áreas.",
     funcoes:
       "Acompanha prazos, satisfação dos clientes e erros recorrentes. Garante a aplicação dos procedimentos e resolve bloqueios entre áreas.",
     podeDecidir:
       "Define prioridades, redistribui recursos, aprova procedimentos e decide como resolver falhas de serviço. Autoriza correções e compensações até ao seu limite.",
     pedeAprovacao:
       "Ao Marco: alterações estruturais, contratações, investimentos fora do orçamento e compromissos acima da autonomia da Daniela.",
-    equipa: ["rafaela", "vera", "constanca"],
+    equipa: ["rafaela"],
   },
   {
     slug: "rafaela",
@@ -312,7 +312,7 @@ const PESSOAS: Pessoa[] = [
     nome: "Vera Coelho",
     iniciais: "VC",
     cargo: "Diretora de Viagens de Grupo",
-    reportaA: "Daniela Ferreira",
+    reportaA: "Marco Lima",
     dirige:
       "As pessoas que a Daniela afeta a cada grupo e os responsáveis pelo acompanhamento da viagem.",
     funcoes:
@@ -320,7 +320,7 @@ const PESSOAS: Pessoa[] = [
     podeDecidir:
       "Ajusta horários, fornecedores e detalhes do programa dentro do orçamento e das condições aprovadas, respeitando o compromisso com o cliente.",
     pedeAprovacao:
-      "À Daniela: alterações relevantes, compensações acima do limite da Vera e compromissos dentro da autonomia da Daniela. Acima desse nível, decide o Marco.",
+      "Ao Marco: alterações relevantes, compensações acima do limite da Vera e compromissos acima da sua autonomia.",
     equipa: [],
   },
   {
@@ -328,14 +328,14 @@ const PESSOAS: Pessoa[] = [
     nome: "Constança Almeida",
     iniciais: "CA",
     cargo: "Diretora de Desenvolvimento e Expansão dos Embaixadores CruiseLovers",
-    reportaA: "Daniela Ferreira",
+    reportaA: "Marco Lima",
     dirige: "A atividade e o desenvolvimento da rede de embaixadores.",
     funcoes:
       "Recruta e integra embaixadores, organiza a formação inicial e acompanha a atividade da rede. A Rafaela define como o comercial recebe e trata os pedidos da rede.",
     podeDecidir:
       "Seleciona candidatos segundo os critérios aprovados e define o calendário de recrutamento dentro do plano.",
     pedeAprovacao:
-      "À Daniela: iniciativas fora do plano ou do orçamento. Ao Marco, através da Daniela: comissões, exclusividades e mudanças ao modelo de parceria.",
+      "Ao Marco: iniciativas fora do plano ou do orçamento, comissões, exclusividades e mudanças ao modelo de parceria.",
     equipa: [],
   },
   {
@@ -430,12 +430,12 @@ const DECISOES: TipoDecisao[] = [
       },
       {
         pessoa: "daniela",
-        decide: "Autoriza correções e compensações até ao seu limite.",
+        decide: "Autoriza correções e compensações nas restantes áreas até ao seu limite.",
         limiteADefinir: true,
       },
       {
         pessoa: "marco",
-        decide: "Decide o que ultrapassa a autonomia da Daniela.",
+        decide: "Decide o que ultrapassa a autonomia da Vera e da Daniela.",
       },
     ],
     nota: "Pedidos de rotina: a Fabiana resolve-os dentro das condições contratadas e pede correções. Em falhas de serviço, custos extraordinários ou casos que abranjam várias áreas, envolve a Daniela.",
@@ -451,14 +451,9 @@ const DECISOES: TipoDecisao[] = [
           "Ajusta horários, fornecedores e detalhes do programa dentro do orçamento e das condições aprovadas.",
       },
       {
-        pessoa: "daniela",
-        decide:
-          "Aprova alterações relevantes e compromissos dentro da sua autonomia.",
-        limiteADefinir: true,
-      },
-      {
         pessoa: "marco",
-        decide: "Decide acima do nível da Daniela.",
+        decide:
+          "Aprova alterações relevantes e compromissos acima da autonomia da Vera.",
       },
     ],
     nota: "Ainda por definir: quem pode aprovar depósitos, bloqueios de cabines e outros compromissos financeiros.",
@@ -496,13 +491,9 @@ const DECISOES: TipoDecisao[] = [
           "Seleciona candidatos segundo os critérios aprovados e define o calendário de recrutamento dentro do plano.",
       },
       {
-        pessoa: "daniela",
-        decide: "Aprova iniciativas fora do plano ou do orçamento.",
-      },
-      {
         pessoa: "marco",
         decide:
-          "Decide sobre comissões, exclusividades e mudanças ao modelo de parceria (através da Daniela).",
+          "Decide sobre iniciativas fora do plano ou do orçamento, comissões, exclusividades e mudanças ao modelo de parceria.",
       },
     ],
   },
@@ -589,13 +580,13 @@ const CENARIOS: Cenario[] = [
         texto: "Segue com a solução dentro da sua autonomia.",
       },
       {
-        pessoa: "daniela",
+        pessoa: "marco",
         tipo: "decisao",
         ramo: "Sim",
         texto: "Decide o que a Famatour pode assumir.",
       },
     ],
-    resumo: "A Vera negoceia e propõe. Se o compromisso com o cliente muda, quem decide é a Daniela.",
+    resumo: "A Vera negoceia e propõe. Se o compromisso com o cliente muda, quem decide é o Marco.",
   },
   {
     slug: "dois-processos",
@@ -741,7 +732,7 @@ const PENDENTES: GrupoPendentes[] = [
       {
         titulo: "Linhas de reporte",
         detalhe:
-          "Validar a chefia direta da Carolina e da Fabiana e a linha de reporte da Constança. Cada pessoa valida o seu cargo.",
+          "Confirmar que a Daniela, a Vera e a Constança reportam ao Marco, e a Carolina e a Fabiana à Rafaela. Cada pessoa valida o seu cargo.",
         quemDecide: "Cada pessoa, com o Marco",
       },
       {
