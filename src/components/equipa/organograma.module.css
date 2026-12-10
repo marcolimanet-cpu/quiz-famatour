@@ -1,0 +1,98 @@
+/* Árvore do organograma: vertical (indentada) no telemóvel, horizontal a
+   partir de 768px com linhas de ligação. */
+.arvore,
+.arvore ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.arvore ul {
+  margin-left: 1.25rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--color-azul-100);
+}
+
+.arvore li {
+  position: relative;
+  padding-top: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .arvore {
+    display: flex;
+    justify-content: center;
+  }
+
+  .arvore ul {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin: 0;
+    padding: 1.25rem 0 0;
+    border-left: 0;
+  }
+
+  .arvore ul::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    height: 1.25rem;
+    border-left: 2px solid var(--color-azul-100);
+  }
+
+  .arvore li {
+    padding: 1.25rem 0.375rem 0;
+    text-align: center;
+  }
+
+  .arvore > li {
+    padding-top: 0;
+  }
+
+  .arvore li::before,
+  .arvore li::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 50%;
+    width: 50%;
+    height: 1.25rem;
+    border-top: 2px solid var(--color-azul-100);
+  }
+
+  .arvore li::after {
+    right: auto;
+    left: 50%;
+    border-left: 2px solid var(--color-azul-100);
+  }
+
+  .arvore > li::before,
+  .arvore > li::after {
+    display: none;
+  }
+
+  .arvore li:only-child {
+    padding-top: 0;
+  }
+
+  .arvore li:only-child::before,
+  .arvore li:only-child::after {
+    display: none;
+  }
+
+  .arvore li:first-child::before,
+  .arvore li:last-child::after {
+    border: 0 none;
+  }
+
+  .arvore li:last-child::before {
+    border-right: 2px solid var(--color-azul-100);
+    border-radius: 0 8px 0 0;
+  }
+
+  .arvore li:first-child::after {
+    border-radius: 8px 0 0 0;
+  }
+}
