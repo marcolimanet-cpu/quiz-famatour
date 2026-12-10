@@ -38,58 +38,30 @@ por isso não há RLS por policies a configurar nem chave anon em lado nenhum.
 
 ## Plataforma interna da equipa (/equipa)
 
-Área interna com a Missão, Visão e Valores e o Modelo de Direção e Autonomia
-(v1, dezembro de 2026). Tem login, registo de leituras e validações e
-administração. Não aparece em pesquisas (`noindex`).
+Página interna de consulta com a Missão, Visão e Valores e o Modelo de Direção e
+Autonomia (v1, dezembro de 2026). **Não tem login nem registo de leituras**: é
+uma página para consultar. Não aparece em pesquisas (`noindex`), mas quem tiver
+o link consegue abri-la, por isso não a partilhes fora da equipa.
 
-### Como funciona o acesso
+Não precisa de configuração: o conteúdo está em `src/lib/equipa/conteudo.ts`.
+Para o mudar, edita esse ficheiro e faz deploy. Os limites de decisão que ainda
+estão "A definir" preenchem-se aí (campo `limite` de cada degrau) e os
+pendentes resolvidos marcam-se com `aprovado: true`.
 
-O login (Supabase Auth, por código enviado por email) só prova **quem és**. Quem
-pode entrar decide-se na tabela `equipa_membros`: um email que não esteja lá, ou
-esteja inativo, não vê nada, mesmo com login válido. Só se envia código a membros
-ativos, e só a emails `@famatour.pt`. Se algo não estiver configurado, ninguém
-entra (falha "fechada").
+### Opcional: guardar o conteúdo no Supabase
 
-### Configurar (uma vez)
+Só faz sentido se quiseres editar o conteúdo sem fazer deploy. Corre
+`supabase/equipa-schema.sql` e `supabase/equipa-seed.sql` no SQL Editor e define
+`EQUIPA_FONTE=base-de-dados`. Sem essa variável, a base de dados nem é consultada.
+Ainda não há ecrã de edição: sem login, editar na página não seria seguro.
+Edita-se na tabela `equipa_blocos` do Supabase.
 
-1. **Base de dados.** No SQL Editor do Supabase, por esta ordem:
-   `supabase/equipa-schema.sql`, `supabase/equipa-seed.sql`,
-   `supabase/equipa-acesso.sql`. Podem ser corridos mais do que uma vez.
-2. **Primeiro administrador.** Copia `supabase/equipa-primeiro-admin.sql.exemplo`,
-   troca o email pelo teu (`@famatour.pt`, minúsculas) e corre-o. Os restantes
-   membros adicionam-se depois na plataforma, em Administração > Membros.
-3. **Variável de ambiente** `SUPABASE_ANON_KEY` (Project Settings > API > anon
-   public), na Vercel e no `.env.local`. As outras já existem do quiz.
-4. **Supabase > Authentication:**
-   - Providers > Email: ligado. Desligar "Confirm email" não é preciso.
-   - Email Templates > "Magic Link": acrescenta o código ao texto, por exemplo
-     `O teu código: {{ .Token }}`. Sem isto o email só traz o link.
-   - URL Configuration: em "Redirect URLs" junta
-     `https://O-TEU-DOMINIO/equipa/auth/callback` (e `http://localhost:3000/equipa/auth/callback`
-     para desenvolvimento).
-   - **Importante:** o envio de emails de origem do Supabase tem um limite muito
-     baixo (poucos emails por hora para o projeto todo). Para uma equipa a usar a
-     sério, configura SMTP próprio em Authentication > SMTP Settings.
+Depois de mudar o conteúdo de arranque em `conteudo.ts`, regenera o SQL com
+`npm run equipa:seed`. A validação do conteúdo está em `src/lib/equipa/esquemas.ts`.
 
-### Conteúdo e versões
-
-O conteúdo vive na base de dados e é lido a cada pedido. Em Administração:
-
-- **Participação:** quem já leu cada secção e quem validou a ficha.
-- **Membros:** adicionar, ligar a uma ficha, tornar administrador, desativar.
-- **Conteúdo:** estado das secções, limites de decisão ("A definir" até serem
-  preenchidos), pendentes aprovados e um editor avançado (JSON validado).
-- **Versões:** publicar uma versão nova copia a atual; leituras e validações
-  recomeçam (pertencem a uma versão); a anterior fica no histórico.
-
-Corrigir um erro de escrita não precisa de versão nova: edita o conteúdo sem
-publicar. Publica só quando o modelo muda a sério.
-
-Se a base de dados faltar ou um bloco tiver JSON inválido, a plataforma mostra o
-conteúdo de arranque e avisa no rodapé, em vez de falhar. Para mudar o conteúdo
-de arranque: edita `src/lib/equipa/conteudo.ts` e corre `npm run equipa:seed`
-para regenerar `supabase/equipa-seed.sql`. A validação está em
-`src/lib/equipa/esquemas.ts`.
+*A versão com login, "Li e compreendi", validação de fichas e administração foi
+construída e testada, e desfeita por não ser necessária. Está no histórico do git
+(commit `c7aaca3`) e pode ser recuperada com `git revert` do commit de reversão.*
 
 ## Variáveis de ambiente
 

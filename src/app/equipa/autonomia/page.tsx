@@ -3,7 +3,6 @@ import { Aparecer } from "@/components/equipa/Aparecer";
 import { CabecalhoPagina } from "@/components/equipa/CabecalhoPagina";
 import { EscadaDecisao } from "@/components/equipa/EscadaDecisao";
 import { Icone } from "@/components/equipa/Icone";
-import { RegistoLeitura } from "@/components/equipa/RegistoLeitura";
 import { ProximaSeccao } from "@/components/equipa/ProximaSeccao";
 import { obterConteudo } from "@/lib/equipa/dados";
 
@@ -71,7 +70,6 @@ export default async function Autonomia() {
           ))}
         </div>
 
-        <RegistoLeitura slug="autonomia" />
         <ProximaSeccao slug="autonomia" />
       </div>
     </>

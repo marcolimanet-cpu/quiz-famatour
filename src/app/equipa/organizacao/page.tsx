@@ -3,7 +3,6 @@ import { Aparecer } from "@/components/equipa/Aparecer";
 import { CabecalhoPagina } from "@/components/equipa/CabecalhoPagina";
 import { ChecklistProjeto } from "@/components/equipa/ChecklistProjeto";
 import { Icone } from "@/components/equipa/Icone";
-import { RegistoLeitura } from "@/components/equipa/RegistoLeitura";
 import { ProximaSeccao } from "@/components/equipa/ProximaSeccao";
 import { obterConteudo } from "@/lib/equipa/dados";
 
@@ -107,7 +106,6 @@ export default async function Organizacao() {
           <ChecklistProjeto filtro={o.filtroProjeto} />
         </Aparecer>
 
-        <RegistoLeitura slug="organizacao" />
         <ProximaSeccao slug="organizacao" />
       </div>
     </>

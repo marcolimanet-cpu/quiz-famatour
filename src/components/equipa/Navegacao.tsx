@@ -5,30 +5,14 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { BrandLogo } from "@/components/BrandLogo";
-import { sair } from "@/app/equipa/entrar/acoes";
 import type { Seccao, Versao } from "@/lib/equipa/conteudo";
 import { Icone } from "./Icone";
-
-export interface UtilizadorNav {
-  nome: string;
-  admin: boolean;
-}
 
 function ativa(pathname: string, href: string) {
   return href === "/equipa" ? pathname === "/equipa" : pathname.startsWith(href);
 }
 
-function ListaLinks({
-  seccoes,
-  lidas,
-  admin,
-  aoNavegar,
-}: {
-  seccoes: Seccao[];
-  lidas: Record<string, string>;
-  admin: boolean;
-  aoNavegar?: () => void;
-}) {
+function ListaLinks({ seccoes, aoNavegar }: { seccoes: Seccao[]; aoNavegar?: () => void }) {
   const pathname = usePathname();
   return (
     <ul className="space-y-1">
@@ -53,80 +37,24 @@ function ListaLinks({
               >
                 <Icone nome={s.icone} className="h-[18px] w-[18px]" />
               </span>
-              <span className="flex-1">{s.curto}</span>
-              {lidas[s.slug] ? (
-                <span className="flex h-5 w-5 items-center justify-center rounded-full bg-emerald-500/20 text-emerald-300">
-                  <Icone nome="visto" className="h-3.5 w-3.5" />
-                  <span className="sr-only">Lido</span>
-                </span>
-              ) : null}
+              {s.curto}
             </Link>
           </li>
         );
       })}
-      {admin ? (
-        <li className="mt-3 border-t border-white/10 pt-3">
-          <Link
-            href="/equipa/admin"
-            onClick={aoNavegar}
-            aria-current={ativa(pathname, "/equipa/admin") ? "page" : undefined}
-            className={`flex items-center gap-3 rounded-xl px-3 py-2.5 text-[15px] font-medium transition focus-visible:outline-2 focus-visible:outline-dourado-500 ${
-              ativa(pathname, "/equipa/admin")
-                ? "bg-white/10 text-white"
-                : "text-azul-100 hover:bg-white/5 hover:text-white"
-            }`}
-          >
-            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/5 text-dourado-400">
-              <Icone nome="cadeado" className="h-[18px] w-[18px]" />
-            </span>
-            Administração
-          </Link>
-        </li>
-      ) : null}
     </ul>
   );
 }
 
-function Rodape({ versao, utilizador }: { versao: Versao; utilizador: UtilizadorNav }) {
+function Rodape({ versao }: { versao: Versao }) {
   return (
-    <div className="space-y-3">
-      <div className="flex items-center gap-3 rounded-xl bg-white/5 p-3">
-        <span
-          aria-hidden="true"
-          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-dourado-500 font-display text-sm font-semibold text-azul-950"
-        >
-          {utilizador.nome.charAt(0).toUpperCase()}
-        </span>
-        <span className="min-w-0 flex-1 truncate text-sm font-semibold text-white">
-          {utilizador.nome}
-        </span>
-        <form action={sair}>
-          <button
-            type="submit"
-            className="rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-dourado-500"
-          >
-            Sair
-          </button>
-        </form>
-      </div>
-      <p className="text-xs leading-relaxed text-azul-100/70">
-        Documento interno · {versao.rotulo} · {versao.dataRotulo}
-      </p>
-    </div>
+    <p className="text-xs leading-relaxed text-azul-100/70">
+      Documento interno · {versao.rotulo} · {versao.dataRotulo}
+    </p>
   );
 }
 
-export function Navegacao({
-  seccoes,
-  versao,
-  utilizador,
-  lidas,
-}: {
-  seccoes: Seccao[];
-  versao: Versao;
-  utilizador: UtilizadorNav;
-  lidas: Record<string, string>;
-}) {
+export function Navegacao({ seccoes, versao }: { seccoes: Seccao[]; versao: Versao }) {
   const [aberto, setAberto] = useState(false);
 
   // O menu fecha ao tocar num link (aoNavegar) e com a tecla Esc.
@@ -152,9 +80,9 @@ export function Navegacao({
           Plataforma da equipa
         </p>
         <nav aria-label="Secções" className="mt-8 flex-1 overflow-y-auto">
-          <ListaLinks seccoes={seccoes} lidas={lidas} admin={utilizador.admin} />
+          <ListaLinks seccoes={seccoes} />
         </nav>
-        <Rodape versao={versao} utilizador={utilizador} />
+        <Rodape versao={versao} />
       </aside>
 
       {/* Telemóvel e tablet: barra superior + menu em ecrã inteiro */}
@@ -199,14 +127,9 @@ export function Navegacao({
               </button>
             </div>
             <nav aria-label="Secções" className="mt-8 flex-1 overflow-y-auto">
-              <ListaLinks
-                seccoes={seccoes}
-                lidas={lidas}
-                admin={utilizador.admin}
-                aoNavegar={() => setAberto(false)}
-              />
+              <ListaLinks seccoes={seccoes} aoNavegar={() => setAberto(false)} />
             </nav>
-            <Rodape versao={versao} utilizador={utilizador} />
+            <Rodape versao={versao} />
           </motion.div>
         ) : null}
       </AnimatePresence>

@@ -3,17 +3,13 @@ import { Aparecer } from "@/components/equipa/Aparecer";
 import { CabecalhoPagina } from "@/components/equipa/CabecalhoPagina";
 import { Icone } from "@/components/equipa/Icone";
 import { Organograma } from "@/components/equipa/Organograma";
-import { RegistoLeitura } from "@/components/equipa/RegistoLeitura";
 import { ProximaSeccao } from "@/components/equipa/ProximaSeccao";
 import { obterConteudo } from "@/lib/equipa/dados";
-import { obterRegisto } from "@/lib/equipa/registo";
-import { exigirMembro } from "@/lib/equipa/sessao";
 
 export const metadata: Metadata = { title: "Organograma" };
 
 export default async function PaginaOrganograma() {
-  const eu = await exigirMembro();
-  const [{ pessoas }, registo] = await Promise.all([obterConteudo(), obterRegisto()]);
+  const { pessoas } = await obterConteudo();
   return (
     <>
       <CabecalhoPagina
@@ -24,12 +20,7 @@ export default async function PaginaOrganograma() {
       <div className="mx-auto max-w-5xl px-5 py-12 sm:px-8 sm:py-16">
         <Aparecer>
           <div className="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-azul-100 sm:p-8 md:overflow-x-auto">
-            <Organograma
-              pessoas={pessoas}
-              validacoes={registo.validacoes}
-              meuSlug={eu.pessoaSlug}
-              registoAtivo={registo.ativo}
-            />
+            <Organograma pessoas={pessoas} />
           </div>
         </Aparecer>
 
@@ -41,7 +32,6 @@ export default async function PaginaOrganograma() {
           </p>
         </div>
 
-        <RegistoLeitura slug="organograma" />
         <ProximaSeccao slug="organograma" />
       </div>
     </>

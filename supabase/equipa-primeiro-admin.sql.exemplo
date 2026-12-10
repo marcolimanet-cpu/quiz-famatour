@@ -1,6 +1,0 @@
--- Cria o primeiro administrador. Troca o email pelo teu (tem de ser @famatour.pt,
--- em minúsculas) e corre no SQL Editor do Supabase. Os restantes membros são
--- adicionados depois na própria plataforma, em Administração > Membros.
-insert into public.equipa_membros (email, nome, pessoa_slug, admin)
-values ('nome@famatour.pt', 'Marco Lima', 'marco', true)
-on conflict (email) do nothing;

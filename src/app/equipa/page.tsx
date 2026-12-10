@@ -6,8 +6,6 @@ import { Icone } from "@/components/equipa/Icone";
 import { SeloEstado } from "@/components/equipa/SeloEstado";
 import { formatarData } from "@/lib/equipa/ajudas";
 import { obterConteudo } from "@/lib/equipa/dados";
-import { obterRegisto } from "@/lib/equipa/registo";
-import { exigirMembro } from "@/lib/equipa/sessao";
 import type { NomeIcone } from "@/lib/equipa/conteudo";
 
 export const metadata: Metadata = { title: "Início" };
@@ -37,17 +35,10 @@ const EM_2_MINUTOS: { n: string; icone: NomeIcone; titulo: string; texto: string
 ];
 
 export default async function Inicio() {
-  const eu = await exigirMembro();
-  const [c, registo] = await Promise.all([obterConteudo(), obterRegisto()]);
-  const totalPendentes = c.pendentes.reduce(
-    (n, g) => n + g.itens.filter((i) => !i.aprovado).length,
-    0
-  );
+  const c = await obterConteudo();
+  const totalPendentes = c.pendentes.reduce((n, g) => n + g.itens.length, 0);
   const atalhos = c.seccoes.filter((s) => s.slug !== "inicio");
   const inicio = c.seccoes.find((s) => s.slug === "inicio");
-  const porLer = atalhos.filter((s) => !registo.lidas[s.slug]);
-  const lidas = atalhos.length - porLer.length;
-  const minhaFicha = eu.pessoaSlug ? registo.validacoes[eu.pessoaSlug] : undefined;
 
   return (
     <>
@@ -90,64 +81,6 @@ export default async function Inicio() {
       </section>
 
       <div className="mx-auto max-w-5xl px-5 py-14 sm:px-8 sm:py-20">
-        {registo.ativo ? (
-          <Aparecer className="mb-14">
-            <section
-              aria-label="O teu progresso"
-              className="rounded-3xl bg-azul-950 p-6 text-white sm:p-8"
-            >
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-dourado-400">
-                O teu progresso, {eu.nome.split(" ")[0]}
-              </p>
-              <div className="mt-3 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
-                <div className="flex-1">
-                  <p className="font-display text-3xl font-semibold">
-                    {lidas} de {atalhos.length} secções lidas
-                  </p>
-                  <div
-                    className="mt-3 h-2.5 overflow-hidden rounded-full bg-white/15"
-                    role="progressbar"
-                    aria-valuemin={0}
-                    aria-valuemax={atalhos.length}
-                    aria-valuenow={lidas}
-                    aria-label="Secções lidas"
-                  >
-                    <div
-                      className="h-full rounded-full bg-dourado-400 transition-all"
-                      style={{ width: `${(lidas / atalhos.length) * 100}%` }}
-                    />
-                  </div>
-                  {eu.pessoaSlug ? (
-                    <p className="mt-3 flex items-center gap-2 text-sm text-azul-100">
-                      <Icone
-                        nome={minhaFicha ? "visto" : "bandeira"}
-                        className="h-4 w-4 text-dourado-400"
-                      />
-                      {minhaFicha
-                        ? `A tua ficha está validada (${minhaFicha.em}).`
-                        : "A tua ficha ainda está por validar."}
-                    </p>
-                  ) : null}
-                </div>
-                {porLer[0] ? (
-                  <Link
-                    href={porLer[0].href}
-                    className="inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-dourado-500 px-6 text-[15px] font-semibold text-azul-950 transition hover:bg-dourado-400 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
-                  >
-                    {lidas === 0 ? "Começar a ler" : "Continuar"}: {porLer[0].curto}
-                    <Icone nome="seta-direita" className="h-5 w-5" />
-                  </Link>
-                ) : (
-                  <p className="flex items-center gap-2 rounded-full bg-emerald-500/15 px-5 py-3 text-sm font-semibold text-emerald-200">
-                    <Icone nome="visto" className="h-5 w-5" />
-                    Leste tudo. Obrigado.
-                  </p>
-                )}
-              </div>
-            </section>
-          </Aparecer>
-        ) : null}
-
         <Aparecer>
           <p className="text-sm font-semibold uppercase tracking-[0.14em] text-azul-700">
             Em 2 minutos

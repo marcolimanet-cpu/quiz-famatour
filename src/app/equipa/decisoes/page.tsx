@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Cenarios } from "@/components/equipa/Cenarios";
 import { CabecalhoPagina } from "@/components/equipa/CabecalhoPagina";
-import { RegistoLeitura } from "@/components/equipa/RegistoLeitura";
 import { ProximaSeccao } from "@/components/equipa/ProximaSeccao";
 import { obterConteudo } from "@/lib/equipa/dados";
 
@@ -17,7 +16,6 @@ export default async function Decisoes() {
       />
       <div className="mx-auto max-w-5xl px-5 py-12 sm:px-8 sm:py-16">
         <Cenarios cenarios={cenarios} pessoas={pessoas} />
-        <RegistoLeitura slug="decisoes" />
         <ProximaSeccao slug="decisoes" />
       </div>
     </>

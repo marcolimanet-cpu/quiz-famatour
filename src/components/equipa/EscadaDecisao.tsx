@@ -38,11 +38,7 @@ export function EscadaDecisao({ d, pessoas }: { d: TipoDecisao; pessoas: Pessoa[
                     <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-800 ring-1 ring-inset ring-emerald-200">
                       Decide
                     </span>
-                    {g.limite ? (
-                      <span className="rounded-full bg-azul-900 px-2.5 py-0.5 text-xs font-semibold text-white">
-                        Limite: {g.limite}
-                      </span>
-                    ) : g.limiteADefinir ? (
+                    {g.limiteADefinir ? (
                       <span className="rounded-full border border-dashed border-dourado-500 px-2.5 py-0.5 text-xs font-semibold text-[#7a5614]">
                         Limite: A definir
                       </span>

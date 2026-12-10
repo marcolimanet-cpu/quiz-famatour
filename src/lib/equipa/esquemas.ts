@@ -53,7 +53,6 @@ const degrau = z.object({
   pessoa: texto,
   decide: texto,
   limiteADefinir: z.boolean().optional(),
-  limite: texto.optional(),
 });
 
 const tipoDecisao = z.object({
@@ -80,12 +79,7 @@ const cenario = z.object({
   resumo: texto,
 });
 
-const pendente = z.object({
-  titulo: texto,
-  detalhe: texto,
-  quemDecide: texto,
-  aprovado: z.boolean().optional(),
-});
+const pendente = z.object({ titulo: texto, detalhe: texto, quemDecide: texto });
 
 export const ESQUEMAS_BLOCOS: { [K in keyof BlocosEquipa]: z.ZodType<BlocosEquipa[K]> } = {
   missao: z.object({

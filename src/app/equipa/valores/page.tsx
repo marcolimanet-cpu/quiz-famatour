@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Aparecer } from "@/components/equipa/Aparecer";
 import { CabecalhoPagina } from "@/components/equipa/CabecalhoPagina";
 import { Icone } from "@/components/equipa/Icone";
-import { RegistoLeitura } from "@/components/equipa/RegistoLeitura";
 import { ProximaSeccao } from "@/components/equipa/ProximaSeccao";
 import { obterConteudo } from "@/lib/equipa/dados";
 
@@ -55,7 +54,6 @@ export default async function Valores() {
           aprovados pela direção.
         </p>
 
-        <RegistoLeitura slug="valores" />
         <ProximaSeccao slug="valores" />
       </div>
     </>
