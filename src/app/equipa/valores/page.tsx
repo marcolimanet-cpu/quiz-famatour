@@ -41,7 +41,7 @@ export default async function Valores() {
                         Exemplo proposto
                       </span>
                     </p>
-                    <p className="mt-2 text-[15px] leading-relaxed text-azul-950">{v.naPratica}</p>
+                    <p className="mt-2 whitespace-pre-line text-[15px] leading-relaxed text-azul-950">{v.naPratica}</p>
                   </div>
                 </article>
               </Aparecer>
