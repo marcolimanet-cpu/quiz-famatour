@@ -219,7 +219,8 @@ const VALORES: Valor[] = [
     descricao:
       "Propomos melhorias, testamos ideias e corrigimos as causas dos erros que se repetem.",
     naPratica:
-      "O mesmo erro aparece em duas reservas? Não se corrige uma terceira vez. Propõe-se a alteração ao procedimento para ele deixar de acontecer.",
+      "A Fabiana repara que vários clientes perguntam se as bebidas e as gorjetas estão incluídas no orçamento do cruzeiro. Propõe acrescentar um resumo com o que está incluído e o que é pago à parte. Testa-o nas propostas da semana e, se as dúvidas diminuírem, partilha o modelo com a equipa para todos o usarem.",
+    exemploValidado: true,
   },
   {
     slug: "transparencia-e-responsabilidade",
