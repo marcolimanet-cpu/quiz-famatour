@@ -284,6 +284,7 @@ const PESSOAS: Pessoa[] = [
     slug: "daniela",
     nome: "Daniela Ferreira",
     iniciais: "DF",
+    foto: "/images/equipa/daniela.png",
     cargo: "Diretora de Operações e Qualidade",
     reportaA: "Marco Lima",
     dirige: "Rafaela, Vera e Constança. Coordena a operação das três áreas.",
