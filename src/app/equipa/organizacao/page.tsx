@@ -4,12 +4,13 @@ import { CabecalhoPagina } from "@/components/equipa/CabecalhoPagina";
 import { ChecklistProjeto } from "@/components/equipa/ChecklistProjeto";
 import { Icone } from "@/components/equipa/Icone";
 import { ProximaSeccao } from "@/components/equipa/ProximaSeccao";
+import Link from "next/link";
 import { obterConteudo } from "@/lib/equipa/dados";
 
 export const metadata: Metadata = { title: "Como nos organizamos" };
 
 export default async function Organizacao() {
-  const { organizacao: o } = await obterConteudo();
+  const { organizacao: o, pessoas } = await obterConteudo();
   return (
     <>
       <CabecalhoPagina
@@ -39,6 +40,52 @@ export default async function Organizacao() {
                       {ind.titulo}
                     </span>
                   </div>
+                </Aparecer>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        {/* Responsabilidades de cada pessoa */}
+        <section aria-labelledby="pessoas">
+          <Aparecer>
+            <h2 id="pessoas" className="font-display text-3xl font-semibold text-azul-950">
+              O que cada pessoa assegura
+            </h2>
+            <p className="mt-2 text-slate-700">
+              Funções de cada cargo.{" "}
+              <Link
+                href="/equipa/organograma"
+                className="font-semibold text-azul-700 underline decoration-dourado-400 underline-offset-4"
+              >
+                Ver quem reporta a quem
+              </Link>
+              .
+            </p>
+          </Aparecer>
+          <ul className="mt-6 grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+            {pessoas.map((p, i) => (
+              <li key={p.slug}>
+                <Aparecer atraso={(i % 3) * 0.06} className="h-full">
+                  <article className="flex h-full flex-col rounded-2xl bg-white p-5 ring-1 ring-azul-100">
+                    <div>
+                      <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-azul-700 to-azul-950 font-display text-base font-semibold text-white ring-2 ring-dourado-400/70">
+                        {p.iniciais}
+                      </span>
+                      <h3 className="mt-3 font-display text-xl font-semibold leading-tight text-azul-950">
+                        {p.nome}
+                      </h3>
+                      <p className="mt-0.5 text-sm leading-snug text-slate-600">{p.cargo}</p>
+                    </div>
+                    <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#7a5614]">
+                      Funções
+                    </p>
+                    <p className="mt-1 text-[15px] leading-relaxed text-slate-700">{p.funcoes}</p>
+                    <p className="mt-auto pt-4 text-sm text-slate-600">
+                      <span className="font-semibold text-azul-900">Dirige: </span>
+                      {p.dirige}
+                    </p>
+                  </article>
                 </Aparecer>
               </li>
             ))}
