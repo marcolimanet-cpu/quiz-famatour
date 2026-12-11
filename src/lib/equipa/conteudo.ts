@@ -365,6 +365,7 @@ const PESSOAS: Pessoa[] = [
     slug: "fabiana",
     nome: "Fabiana Rodrigues",
     iniciais: "FR",
+    foto: "/images/equipa/fabiana.png",
     cargo: "Diretora de Acompanhamento ao Cliente",
     reportaA: "Rafaela Silva",
     dirige:
