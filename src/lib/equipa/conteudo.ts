@@ -299,6 +299,7 @@ const PESSOAS: Pessoa[] = [
     slug: "rafaela",
     nome: "Rafaela Silva",
     iniciais: "RS",
+    foto: "/images/equipa/rafaela.png",
     cargo: "Diretora Comercial e de Produto",
     reportaA: "Daniela Ferreira",
     dirige: "Carolina e Fabiana. Orienta a equipa e define as prioridades comerciais.",
