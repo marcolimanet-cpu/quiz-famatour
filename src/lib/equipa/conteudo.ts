@@ -130,7 +130,7 @@ const SECCOES_BASE: Omit<Seccao, "estadoEm">[] = [
     href: "/equipa/organizacao",
     titulo: "Como nos organizamos",
     curto: "Como nos organizamos",
-    descricao: "Indicadores, responsabilidades e o filtro dos 4 pontos.",
+    descricao: "Indicadores, responsabilidades e procedimentos de trabalho.",
     icone: "prancheta",
     estado: "em-validacao",
   },

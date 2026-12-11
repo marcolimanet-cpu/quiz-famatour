@@ -30,7 +30,7 @@ select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$),
 on conflict (versao_id, slug) do nothing;
 
 insert into public.equipa_seccoes (versao_id, slug, ordem, titulo, curto, descricao, icone, estado, estado_em)
-select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$), $equipa$organizacao$equipa$, 6, $equipa$Como nos organizamos$equipa$, $equipa$Como nos organizamos$equipa$, $equipa$Indicadores, responsabilidades e o filtro dos 4 pontos.$equipa$, $equipa$prancheta$equipa$, $equipa$em-validacao$equipa$, $equipa$2026-12-10T00:00:00+00:00$equipa$::timestamptz
+select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$), $equipa$organizacao$equipa$, 6, $equipa$Como nos organizamos$equipa$, $equipa$Como nos organizamos$equipa$, $equipa$Indicadores, responsabilidades e procedimentos de trabalho.$equipa$, $equipa$prancheta$equipa$, $equipa$em-validacao$equipa$, $equipa$2026-12-10T00:00:00+00:00$equipa$::timestamptz
 on conflict (versao_id, slug) do nothing;
 
 insert into public.equipa_seccoes (versao_id, slug, ordem, titulo, curto, descricao, icone, estado, estado_em)
