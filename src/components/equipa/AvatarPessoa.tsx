@@ -26,7 +26,7 @@ export function AvatarPessoa({
       } ${p.foto ? "bg-azul-100" : fundo} ${tamanho}`}
     >
       {p.foto ? (
-        <Image src={p.foto} alt="" fill sizes="64px" className="object-cover object-[50%_25%]" />
+        <Image src={p.foto} alt="" fill sizes="64px" className="origin-[50%_30%] scale-[1.45] object-cover object-[50%_30%]" />
       ) : (
         p.iniciais
       )}
