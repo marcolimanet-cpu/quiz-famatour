@@ -268,6 +268,7 @@ const PESSOAS: Pessoa[] = [
     slug: "marco",
     nome: "Marco Lima",
     iniciais: "ML",
+    foto: "/images/equipa/marco.png",
     cargo: "CEO",
     reportaA: null,
     dirige: "Daniela Ferreira.",
