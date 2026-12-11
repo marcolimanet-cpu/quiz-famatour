@@ -64,7 +64,13 @@ export default async function Organizacao() {
                     <p className="mt-2 text-[15px] leading-relaxed text-slate-700">{p.texto}</p>
                     <p className="mt-auto pt-4 text-sm">
                       <span className="font-semibold text-azul-900">Responsável: </span>
-                      <span className="rounded-full border border-dashed border-dourado-500 px-2.5 py-0.5 text-xs font-semibold text-[#7a5614]">
+                      <span
+                        className={
+                          p.responsavel === "A definir"
+                            ? "rounded-full border border-dashed border-dourado-500 px-2.5 py-0.5 text-xs font-semibold text-[#7a5614]"
+                            : "rounded-full bg-azul-900 px-2.5 py-0.5 text-xs font-semibold text-white"
+                        }
+                      >
                         {p.responsavel}
                       </span>
                     </p>

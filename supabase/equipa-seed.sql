@@ -459,17 +459,17 @@ select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$),
     {
       "titulo": "Conteúdos",
       "texto": "A aprovação é atribuída a um responsável interno. A execução é articulada com o parceiro externo.",
-      "responsavel": "A definir"
+      "responsavel": "Marco Lima"
     },
     {
       "titulo": "Reclamações",
       "texto": "Identificar quem acompanha cada caso, informa o cliente e envolve a chefia quando necessário.",
-      "responsavel": "A definir"
+      "responsavel": "Vera Coelho"
     },
     {
       "titulo": "Seguros",
       "texto": "Identificar quem acompanha cada caso, informa o cliente e envolve a chefia quando necessário.",
-      "responsavel": "A definir"
+      "responsavel": "Vera Coelho"
     }
   ],
   "procedimentos": {
@@ -548,16 +548,6 @@ select (select id from public.equipa_versoes where rotulo = $equipa$v1$equipa$),
     "titulo": "Responsáveis por atribuir",
     "icone": "prancheta",
     "itens": [
-      {
-        "titulo": "Conteúdos",
-        "detalhe": "Atribuir a aprovação dos conteúdos a um responsável interno.",
-        "quemDecide": "A definir"
-      },
-      {
-        "titulo": "Reclamações e seguros",
-        "detalhe": "Identificar quem acompanha cada caso.",
-        "quemDecide": "A definir"
-      },
       {
         "titulo": "Tarefas de rotina",
         "detalhe": "Registar quem assegura chamadas, documentação, consumíveis e marcação de formações.",

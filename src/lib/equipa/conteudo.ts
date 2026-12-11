@@ -664,19 +664,19 @@ const PARTILHADAS: Partilhada[] = [
     titulo: "Conteúdos",
     texto:
       "A aprovação é atribuída a um responsável interno. A execução é articulada com o parceiro externo.",
-    responsavel: "A definir",
+    responsavel: "Marco Lima",
   },
   {
     titulo: "Reclamações",
     texto:
       "Identificar quem acompanha cada caso, informa o cliente e envolve a chefia quando necessário.",
-    responsavel: "A definir",
+    responsavel: "Vera Coelho",
   },
   {
     titulo: "Seguros",
     texto:
       "Identificar quem acompanha cada caso, informa o cliente e envolve a chefia quando necessário.",
-    responsavel: "A definir",
+    responsavel: "Vera Coelho",
   },
 ];
 
@@ -755,16 +755,6 @@ const PENDENTES: GrupoPendentes[] = [
     titulo: "Responsáveis por atribuir",
     icone: "prancheta",
     itens: [
-      {
-        titulo: "Conteúdos",
-        detalhe: "Atribuir a aprovação dos conteúdos a um responsável interno.",
-        quemDecide: "A definir",
-      },
-      {
-        titulo: "Reclamações e seguros",
-        detalhe: "Identificar quem acompanha cada caso.",
-        quemDecide: "A definir",
-      },
       {
         titulo: "Tarefas de rotina",
         detalhe:
