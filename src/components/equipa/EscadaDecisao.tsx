@@ -1,5 +1,6 @@
 import { pessoaPorSlug } from "@/lib/equipa/ajudas";
 import type { Pessoa, TipoDecisao } from "@/lib/equipa/conteudo";
+import { AvatarPessoa } from "./AvatarPessoa";
 import { Icone } from "./Icone";
 
 /**
@@ -24,12 +25,7 @@ export function EscadaDecisao({ d, pessoas }: { d: TipoDecisao; pessoas: Pessoa[
             <li key={`${g.pessoa}-${i}`}>
               <div className="flex gap-4">
                 <div className="flex flex-col items-center">
-                  <span
-                    aria-hidden="true"
-                    className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-emerald-600 font-display text-sm font-semibold text-white"
-                  >
-                    {p.iniciais}
-                  </span>
+                  <AvatarPessoa p={p} tamanho="h-10 w-10 text-sm" fundo="bg-emerald-600" anel={false} />
                   {!ultimo ? <span className="mt-1 w-0.5 flex-1 bg-azul-100" aria-hidden="true" /> : null}
                 </div>
                 <div className={ultimo ? "pb-0" : "pb-2"}>

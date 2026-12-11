@@ -4,20 +4,12 @@ import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { pessoaPorSlug } from "@/lib/equipa/ajudas";
 import type { Pessoa } from "@/lib/equipa/conteudo";
+import { AvatarPessoa } from "./AvatarPessoa";
 import { Icone } from "./Icone";
 import styles from "./organograma.module.css";
 
 function Avatar({ p, grande = false }: { p: Pessoa; grande?: boolean }) {
-  return (
-    <span
-      aria-hidden="true"
-      className={`flex shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-azul-700 to-azul-950 font-display font-semibold text-white ring-2 ring-dourado-400/70 ${
-        grande ? "h-14 w-14 text-lg" : "h-10 w-10 text-sm"
-      }`}
-    >
-      {p.iniciais}
-    </span>
-  );
+  return <AvatarPessoa p={p} tamanho={grande ? "h-14 w-14 text-lg" : "h-10 w-10 text-sm"} />;
 }
 
 function CartaoPessoa({

@@ -250,6 +250,8 @@ export interface Pessoa {
   slug: string;
   nome: string;
   iniciais: string;
+  /** Caminho da fotografia em /public; sem foto, mostram-se as iniciais. */
+  foto?: string;
   cargo: string;
   /** Nome de quem reporta; null para o topo da estrutura. */
   reportaA: string | null;
@@ -311,6 +313,7 @@ const PESSOAS: Pessoa[] = [
     slug: "vera",
     nome: "Vera Coelho",
     iniciais: "VC",
+    foto: "/images/equipa/vera.png",
     cargo: "Diretora de Viagens de Grupo",
     reportaA: "Daniela Ferreira",
     dirige:

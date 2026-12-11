@@ -4,6 +4,7 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { pessoaPorSlug } from "@/lib/equipa/ajudas";
 import type { Cenario, Passo, Pessoa } from "@/lib/equipa/conteudo";
+import { AvatarPessoa } from "./AvatarPessoa";
 import { Icone } from "./Icone";
 
 const ESTILO_PASSO: Record<Passo["tipo"], { cartao: string; etiqueta: string; rotulo: string }> = {
@@ -45,12 +46,7 @@ function CartaoPasso({ p, pessoas, indice }: { p: Passo; pessoas: Pessoa[]; indi
         </p>
       ) : null}
       <div className={`flex items-start gap-4 rounded-2xl border p-4 ${e.cartao}`}>
-        <span
-          aria-hidden="true"
-          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-azul-700 to-azul-950 font-display text-sm font-semibold text-white ring-2 ring-dourado-400/70"
-        >
-          {pessoa.iniciais}
-        </span>
+        <AvatarPessoa p={pessoa} tamanho="h-11 w-11 text-sm" />
         <div>
           <p className="flex flex-wrap items-center gap-2">
             <span className="font-semibold text-azul-950">{pessoa.nome}</span>

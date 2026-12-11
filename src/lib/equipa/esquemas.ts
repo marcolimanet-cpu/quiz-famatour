@@ -40,6 +40,7 @@ const pessoa = z.object({
   slug: texto,
   nome: texto,
   iniciais: texto,
+  foto: z.string().startsWith("/images/").optional(),
   cargo: texto,
   reportaA: texto.nullable(),
   dirige: texto,

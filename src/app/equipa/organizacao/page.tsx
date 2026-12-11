@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { AvatarPessoa } from "@/components/equipa/AvatarPessoa";
 import { Aparecer } from "@/components/equipa/Aparecer";
 import { CabecalhoPagina } from "@/components/equipa/CabecalhoPagina";
 import { Icone } from "@/components/equipa/Icone";
@@ -68,9 +69,7 @@ export default async function Organizacao() {
                 <Aparecer atraso={(i % 3) * 0.06} className="h-full">
                   <article className="flex h-full flex-col rounded-2xl bg-white p-5 ring-1 ring-azul-100">
                     <div>
-                      <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-azul-700 to-azul-950 font-display text-base font-semibold text-white ring-2 ring-dourado-400/70">
-                        {p.iniciais}
-                      </span>
+                      <AvatarPessoa p={p} tamanho="h-12 w-12 text-base" />
                       <h3 className="mt-3 font-display text-xl font-semibold leading-tight text-azul-950">
                         {p.nome}
                       </h3>
