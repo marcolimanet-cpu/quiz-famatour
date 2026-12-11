@@ -331,6 +331,7 @@ const PESSOAS: Pessoa[] = [
     slug: "constanca",
     nome: "Constança Almeida",
     iniciais: "CA",
+    foto: "/images/equipa/constanca.png",
     cargo: "Diretora de Desenvolvimento e Expansão dos Embaixadores CruiseLovers",
     reportaA: "Daniela Ferreira",
     dirige: "A atividade e o desenvolvimento da rede de embaixadores.",
