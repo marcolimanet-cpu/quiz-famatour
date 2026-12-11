@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Aparecer } from "@/components/equipa/Aparecer";
 import { CabecalhoPagina } from "@/components/equipa/CabecalhoPagina";
-import { ChecklistProjeto } from "@/components/equipa/ChecklistProjeto";
 import { Icone } from "@/components/equipa/Icone";
 import { ProximaSeccao } from "@/components/equipa/ProximaSeccao";
 import Link from "next/link";
@@ -153,11 +152,6 @@ export default async function Organizacao() {
             </div>
           </Aparecer>
         </section>
-
-        {/* Filtro dos 4 pontos */}
-        <Aparecer>
-          <ChecklistProjeto filtro={o.filtroProjeto} />
-        </Aparecer>
 
         <ProximaSeccao slug="organizacao" />
       </div>
