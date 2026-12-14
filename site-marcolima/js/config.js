@@ -19,7 +19,12 @@ window.SITE_CONFIG = {
   /* ---------- Ligações das marcas ---------- */
   links: {
     famatour: "https://www.famatour.pt",
-    cruiseLovers: "https://www.cruiselovers.pt"   // vazio = a ligação não aparece
+    cruiseLovers: "https://www.cruiselovers.pt",  // vazio = a ligação não aparece
+    // Redes pessoais (secção Contactos). Cola o endereço completo; vazio = a linha não aparece.
+    whatsapp: "https://wa.me/351918969613",
+    linkedin: "",
+    instagram: "",
+    facebook: ""
   },
 
   /*

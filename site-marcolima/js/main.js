@@ -9,7 +9,7 @@
   var links = C.links || {};
   $$("[data-link]").forEach(function (a) {
     var url = links[a.getAttribute("data-link")];
-    if (url) { a.href = url; } else { a.hidden = true; }
+    if (url) { a.href = url; } else { a.hidden = true; var li = a.closest("[data-canal]"); if (li) li.hidden = true; }
   });
 
   /* ---- Email ---- */
