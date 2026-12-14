@@ -21,7 +21,7 @@ Usar apenas fotografias reais: do Marco, das viagens e dos projetos. Nada de ban
 | `summit1`, `summit2`, `summit3` | Destaque Cruise Lovers Summit (3 fotos pequenas) | 4:3 | 1000 px | **Já colocadas** (`img/summit-palestra.jpg`, `summit-painel.jpg`, `summit-convidados.jpg`). |
 | `padelGrupo` | Caso Cruise Padel (foto principal) | 3:2 | 1500 px | **Já colocada** (`img/cruise-padel-grupo.jpg`). |
 | `ep0` (Virgin, **já colocada**), `ep1` (Valletta, **já colocada**), `ep2` (preço «desde», **já colocada**) | Diário de Bordo | 4:3 | 1200 px | Miniaturas dos três episódios. |
-| *(ficheiro `img/partilha.jpg`)* | Pré-visualização ao partilhar o link | 1200×630 | 1200 px | Fotografia real do Marco. **Atualmente é um recorte da fotografia da abertura.** |
+| *(ficheiro `img/partilha.jpg`)* | Pré-visualização ao partilhar o link | 1200×630 | 1200 px | Montagem com o nome, a frase e a fotografia do Marco (feita a partir da fotografia da abertura). |
 | `imprensa.fotografia` | Recurso para imprensa | livre | alta resolução | Retrato para divulgação. |
 
 `focus` / `focusMobile` (ex.: `"50% 30%"`) decidem que parte da imagem fica visível quando é cortada: no telemóvel o corte é diferente do computador.
