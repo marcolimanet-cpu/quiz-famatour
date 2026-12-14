@@ -54,6 +54,10 @@ window.SITE_CONFIG = {
     golfoPersico:{ src: "img/golfo-persico.jpg", alt: "Marco Lima, de chapéu, óculos de sol e braços cruzados, diante de uma longa colunata branca com colunas douradas e um espelho de água", focus: "50% 50%", w: 901, h: 676 },
     caraibas:    { src: "img/caraibas.jpg", alt: "Marco Lima, de boné e óculos de sol, numa praia de areia clara com um grande navio de cruzeiro atracado ao fundo", focus: "50% 50%", w: 803, h: 602 },
 
+    summitPrincipal: { src: "", alt: "", focus: "50% 50%", w: 1500, h: 1000 },
+    summit1:     { src: "", alt: "", focus: "50% 50%", w: 1000, h: 750 },
+    summit2:     { src: "", alt: "", focus: "50% 50%", w: 1000, h: 750 },
+    summit3:     { src: "", alt: "", focus: "50% 50%", w: 1000, h: 750 },
     padelJogos:  { src: "", alt: "", focus: "50% 50%", w: 1500, h: 1000 },
     padelGrupo:  { src: "img/cruise-padel-grupo.jpg", alt: "Grupo numeroso, todo vestido de preto, a acenar nas escadas do convés de um navio, atrás de duas bandeiras amarelas do Cruise Padel", focus: "50% 50%", w: 1500, h: 999 },
     f1:          { src: "img/f1-abu-dhabi.jpg", alt: "Marco Lima, de chapéu, óculos de sol e camisa coral, de braços cruzados, ao lado de um monolugar de Fórmula 1 com as cores da MSC exposto no convés de um navio", focus: "50% 50%", w: 1400, h: 1050 },
@@ -77,6 +81,7 @@ window.SITE_CONFIG = {
     ilhasGregas: "",
     golfoPersico: "",
     caraibas: "",
+    "summit-caso": "",
     "padel-caso": "",
     "f1-caso": "",
     "realty-caso": ""

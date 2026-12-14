@@ -268,3 +268,11 @@ a[hidden], [data-link][hidden] { display: none; }
 @media print { .topo { position: static; } .js .reveal { opacity: 1; transform: none; } }
 
 .canais .ico { flex: none; width: 24px; height: 24px; color: var(--titulo); }
+
+/* Cruise Lovers Summit: uma fotografia grande e três pequenas */
+.caso__lead { font-family: var(--serif); font-size: clamp(1.35rem, 2.2vw, 1.7rem); line-height: 1.25; color: var(--titulo); margin-bottom: 1.2rem; }
+.slot--summit-g { --ratio: 3 / 2; --ratio-m: 3 / 2; }
+.slot--summit-p { --ratio: 4 / 3; --ratio-m: 4 / 3; padding: 8px; }
+.slot--summit-p::before { font-size: .72rem; max-width: 12ch; }
+.caso__mini { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+@media (min-width: 900px) { .caso--summit .caso__fotos { gap: 12px; } }

@@ -17,6 +17,8 @@ Usar apenas fotografias reais: do Marco, das viagens e dos projetos. Nada de ban
 | `padelJogos` | Caso Cruise Padel | 3:2 | 1500 px | Jogos em terra. |
 | `realty` | Caso Realty ONE Group | 4:3 | 1400 px | **Já colocada** (`img/realty-one-group.jpg`). |
 | `f1` | Caso Fórmula 1 em Abu Dhabi | 4:3 | 1400 px | **Já colocada** (`img/f1-abu-dhabi.jpg`). |
+| `summitPrincipal` | Destaque Cruise Lovers Summit (foto grande) | 3:2 | 1500 px | **Falta.** |
+| `summit1`, `summit2`, `summit3` | Destaque Cruise Lovers Summit (3 fotos pequenas) | 4:3 | 1000 px | **Faltam.** Convém serem de edições diferentes (2025, 2026) ou de momentos distintos. |
 | `padelGrupo` | Caso Cruise Padel (foto principal) | 3:2 | 1500 px | **Já colocada** (`img/cruise-padel-grupo.jpg`). |
 | `ep0` (Virgin, **já colocada**), `ep1` (Valletta, **já colocada**), `ep2` (preço «desde», **já colocada**) | Diário de Bordo | 4:3 | 1200 px | Miniaturas dos três episódios. |
 | *(ficheiro `img/partilha.jpg`)* | Pré-visualização ao partilhar o link | 1200×630 | 1200 px | Fotografia real do Marco. **Atualmente é um recorte da fotografia da abertura.** |
