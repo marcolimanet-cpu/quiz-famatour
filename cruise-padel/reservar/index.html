@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quero participar · Cruise Padel 2027</title><meta name="description" content="Pede informações ou uma reserva para o Cruise Padel 2027. A Famatour confirma a disponibilidade e responde-te.">
+<link rel="canonical" href="https://cruisepadel.pt/reservar/"><meta name="theme-color" content="#050B3D">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_PT"><meta property="og:title" content="Quero participar · Cruise Padel 2027"><meta property="og:description" content="Pede informações ou uma reserva para o Cruise Padel 2027. A Famatour confirma a disponibilidade e responde-te."><meta property="og:url" content="https://cruisepadel.pt/reservar/"><meta property="og:image" content="https://cruisepadel.pt/img/navio-alto-mar.webp">
+<meta name="robots" content="noindex,nofollow"><!-- PENDENTE: remover quando o site for publicado -->
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/barlow-condensed-800i.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css"></head>
+<body class="rev">
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<header class="hdr"><div class="wrap hdr__in">
+<a class="brand" href="/" aria-label="Cruise Padel 2027 · início"><img src="/assets/img/logo-cruise-padel-nuestro.svg" alt="Cruise Padel by Pádel Nuestro" width="236" height="36"></a>
+<nav class="nav" aria-label="Principal"><a href="/">Início</a><a href="/itinerario/">Itinerário</a><a href="/edicao-2026/">Edição 2026</a><a href="/precos/">Preços e condições</a><a href="/faq/">Perguntas frequentes</a><a class="btn btn--sm" href="/reservar/"><span>Quero participar</span></a></nav>
+<button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><span></span><span></span><span></span></button>
+</div><nav class="mnav" id="mnav" aria-label="Menu móvel"><a href="/">Início</a><a href="/itinerario/">Itinerário</a><a href="/edicao-2026/">Edição 2026</a><a href="/precos/">Preços e condições</a><a href="/faq/">Perguntas frequentes</a><a class="btn" href="/reservar/"><span>Quero participar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></nav></header>
+<main id="conteudo">
+<section class="sec dark" style="padding-top:130px">
+  <div class="wrap form-wrap" id="pedido">
+    <div class="aside">
+      <p class="eyebrow">2.ª edição · 2027</p>
+      <h2>Quero<br><span style="color:var(--lime)">participar.</span></h2>
+      <p class="lede">Escolhe se queres só saber mais ou se já queres pedir reserva. Respondemos por email.</p>
+      <ul>
+        <li>Sem compromisso: o pedido fica sujeito a confirmação de disponibilidade pela Famatour.</li>
+        <li>Podes inscrever-te sem parceiro e levar acompanhantes que não jogam.</li>
+        <li>Sem voos ou com voos desde Lisboa ou Porto.</li>
+      </ul>
+      <p class="note">Preços, itinerário e condições nas páginas <a class="link" href="/precos/">Preços</a> e <a class="link" href="/itinerario/">Itinerário</a>.</p>
+    </div>
+
+    <div class="form" id="form-box">
+      <div class="pick-sum" role="status"></div>
+      <form id="pedido-form" novalidate>
+        <fieldset class="seg field"><legend>O que queres fazer?</legend>
+          <div class="seg__row">
+            <input type="radio" name="tipo" id="t-info" value="info"><label for="t-info">Quero informações</label>
+            <input type="radio" name="tipo" id="t-res" value="reserva" checked><label for="t-res">Quero pedir reserva</label>
+          </div>
+        </fieldset>
+
+        <div class="row2">
+          <div class="field"><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required><div class="err">Diz-nos o teu nome.</div></div>
+          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required><div class="err">Indica um email válido.</div></div>
+        </div>
+
+        <div data-only="reserva">
+          <div class="field"><label for="f-tel">Telemóvel (opcional)</label><input id="f-tel" name="telemovel" type="tel" autocomplete="tel" inputmode="tel"><small><span class="pend" data-note="Campo sugerido, não pedido no briefing. Manter ou retirar?">Só se quiseres que liguemos.</span></small></div>
+          <div class="row2">
+            <div class="field"><label for="f-pax">Quantas pessoas viajam?</label><input id="f-pax" name="participantes" type="number" min="1" max="20" value="2" inputmode="numeric"><div class="err"></div></div>
+            <div class="field"><label for="f-play">Quantas jogam?</label><input id="f-play" name="jogadores" type="number" min="0" max="20" value="2" inputmode="numeric"><small>Quem não joga viaja como acompanhante.</small><div class="err"></div></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="f-cabine">Tipo de cabine</label>
+              <select id="f-cabine" name="cabine"><option value="">Escolhe…</option><option value="interior">Interior</option><option value="exterior">Exterior</option><option value="varanda">Com varanda</option><option value="nao">Ainda não sei</option></select><div class="err"></div></div>
+            <div class="field"><label for="f-ocup">Ocupação</label>
+              <select id="f-ocup" name="ocupacao"><option value="nao">Ainda não sei</option><option value="single">Individual</option><option value="duplo">Duplo</option><option value="triplo">Triplo (a pedido)</option><option value="quadruplo">Quádruplo (a pedido)</option></select></div>
+          </div>
+          <fieldset class="seg field"><legend>Programa</legend>
+            <div class="seg__row"><input type="radio" name="programa" id="r-cv" value="com-voos" checked><label for="r-cv">Com voos</label><input type="radio" name="programa" id="r-sv" value="sem-voos"><label for="r-sv">Sem voos</label></div></fieldset>
+          <div class="field" data-airport><label for="f-air">Aeroporto de partida</label>
+            <select id="f-air" name="aeroporto"><option value="">Escolhe…</option><option value="Lisboa">Lisboa</option><option value="Porto">Porto</option></select><div class="err"></div></div>
+        </div>
+
+        <div class="field"><label for="f-msg" id="msg-lbl">Mensagem</label><textarea id="f-msg" name="mensagem"></textarea><small id="msg-hint"></small><div class="err">Escreve uma pequena mensagem.</div></div>
+
+        <div class="hp" aria-hidden="true"><label>Não preencher<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+        <div class="consent">
+          <h4>Privacidade</h4>
+          <label class="chk"><input type="checkbox" id="f-priv" name="privacidade" required><span>Li a <a class="link" href="https://cruisepadel.pt/politica-de-privacidade" target="_blank" rel="noopener">informação sobre privacidade</a> e percebo que os meus dados servem para responder a este pedido. <span class="pend" data-note="Rever a política de privacidade (campos «a preencher») e a base legal do contacto pré-contratual">Texto legal por rever.</span></span></label>
+          <div class="field" style="margin:-6px 0 8px"><div class="err">Precisamos que confirmes que leste a informação sobre privacidade.</div></div>
+          <label class="chk"><input type="checkbox" id="f-mkt" name="marketing"><span>Quero receber novidades e ofertas do Cruise Padel e da Famatour. <em>(Opcional. Não é preciso para o teu pedido e podes cancelar quando quiseres.)</em></span></label>
+        </div>
+
+        <div class="fm-err" role="alert"></div>
+        <button class="btn" type="submit" style="width:100%;margin-top:14px"><span id="submit-lbl">Pedir reserva</span></button>
+      </form>
+
+      <div class="done" role="status" aria-live="polite">
+        <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#050B3D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></div>
+        <h3>Recebido!</h3>
+        <p class="lede" style="margin-inline:auto" id="done-lead"></p>
+        <p>O pedido fica <strong>sujeito a confirmação de disponibilidade pela Famatour</strong>. Vamos responder para o email que indicaste.</p>
+        <div class="sum"></div>
+        <p class="demo" style="background:#fff3cd;border-radius:10px;padding:12px;font-weight:600;color:#5c4400"><strong>Modo de demonstração:</strong> o formulário ainda não está ligado a nenhum email ou sistema e este pedido não foi enviado.</p>
+        <p><a class="link link--arrow" href="/itinerario/">Ver o itinerário</a> · <a class="link link--arrow" href="/faq/">Perguntas frequentes</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</main>
+<footer class="ftr"><div class="wrap"><div class="ftr__g">
+<div><img src="/assets/img/logo-cruise-padel-nuestro.svg" alt="Cruise Padel by Pádel Nuestro" width="236" height="36" loading="lazy"><p>Padel em terra, cruzeiro no Mediterrâneo e festa a bordo.<br><span class="pend" data-note="Confirmar identificação da organização e da agência (nome legal, RNAVT) para o rodapé">Organização Pádel Nuestro · reservas Famatour</span></p></div>
+<div><h4>O site</h4><ul><li><a href="/itinerario/">Itinerário</a></li><li><a href="/edicao-2026/">Edição 2026</a></li><li><a href="/precos/">Preços e condições</a></li><li><a href="/faq/">Perguntas frequentes</a></li></ul></div>
+<div><h4>Participar</h4><ul><li><a href="/reservar/?tipo=reserva#pedido">Pedir reserva</a></li><li><a href="/reservar/?tipo=info#pedido">Pedir informações</a></li></ul></div>
+<div><h4>Contacto</h4><ul><li><a href="mailto:info@cruisepadel.com"><span class="pend" data-note="O site atual usa .com e .pt em sítios diferentes. Confirmar o email oficial">info@cruisepadel.com</span></a></li><li><a href="https://cruisepadel.pt/politica-de-privacidade"><span class="pend" data-note="Ligação ao texto atual, que ainda tem campos «a preencher» (NIF, morada, RNAVT)">Política de privacidade</span></a></li><li><a href="https://cruisepadel.pt/termos-e-condicoes"><span class="pend" data-note="Rever e confirmar o texto legal">Termos e condições</span></a></li></ul></div>
+</div><div class="ftr__b"><span>© 2027 Cruise Padel by Pádel Nuestro</span><span>Fotografias: edição de 2026, salvo indicação em contrário.</span></div></div></footer>
+<div class="bar" aria-label="Acesso rápido"><a class="btn btn--ghost" href="/precos/"><span>Preços</span></a><a class="btn" href="/reservar/"><span>Quero participar</span></a></div>
+<script src="/assets/js/config.js"></script><script src="/assets/js/form.js" defer></script><script src="/assets/js/main.js" defer></script>
+</body></html>

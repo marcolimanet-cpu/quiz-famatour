@@ -1,0 +1,75 @@
+<!--{"title":"Quero participar · Cruise Padel 2027","desc":"Pede informações ou uma reserva para o Cruise Padel 2027. A Famatour confirma a disponibilidade e responde-te.","path":"/reservar/","nav":"","noCta":true,"extraJs":["form.js"]}-->
+<section class="sec dark" style="padding-top:130px">
+  <div class="wrap form-wrap" id="pedido">
+    <div class="aside">
+      <p class="eyebrow">2.ª edição · 2027</p>
+      <h2>Quero<br><span style="color:var(--lime)">participar.</span></h2>
+      <p class="lede">Escolhe se queres só saber mais ou se já queres pedir reserva. Respondemos por email.</p>
+      <ul>
+        <li>Sem compromisso: o pedido fica sujeito a confirmação de disponibilidade pela Famatour.</li>
+        <li>Podes inscrever-te sem parceiro e levar acompanhantes que não jogam.</li>
+        <li>Sem voos ou com voos desde Lisboa ou Porto.</li>
+      </ul>
+      <p class="note">Preços, itinerário e condições nas páginas <a class="link" href="/precos/">Preços</a> e <a class="link" href="/itinerario/">Itinerário</a>.</p>
+    </div>
+
+    <div class="form" id="form-box">
+      <div class="pick-sum" role="status"></div>
+      <form id="pedido-form" novalidate>
+        <fieldset class="seg field"><legend>O que queres fazer?</legend>
+          <div class="seg__row">
+            <input type="radio" name="tipo" id="t-info" value="info"><label for="t-info">Quero informações</label>
+            <input type="radio" name="tipo" id="t-res" value="reserva" checked><label for="t-res">Quero pedir reserva</label>
+          </div>
+        </fieldset>
+
+        <div class="row2">
+          <div class="field"><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required><div class="err">Diz-nos o teu nome.</div></div>
+          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required><div class="err">Indica um email válido.</div></div>
+        </div>
+
+        <div data-only="reserva">
+          <div class="field"><label for="f-tel">Telemóvel (opcional)</label><input id="f-tel" name="telemovel" type="tel" autocomplete="tel" inputmode="tel"><small>{{p:Só se quiseres que liguemos.|Campo sugerido, não pedido no briefing. Manter ou retirar?}}</small></div>
+          <div class="row2">
+            <div class="field"><label for="f-pax">Quantas pessoas viajam?</label><input id="f-pax" name="participantes" type="number" min="1" max="20" value="2" inputmode="numeric"><div class="err"></div></div>
+            <div class="field"><label for="f-play">Quantas jogam?</label><input id="f-play" name="jogadores" type="number" min="0" max="20" value="2" inputmode="numeric"><small>Quem não joga viaja como acompanhante.</small><div class="err"></div></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="f-cabine">Tipo de cabine</label>
+              <select id="f-cabine" name="cabine"><option value="">Escolhe…</option><option value="interior">Interior</option><option value="exterior">Exterior</option><option value="varanda">Com varanda</option><option value="nao">Ainda não sei</option></select><div class="err"></div></div>
+            <div class="field"><label for="f-ocup">Ocupação</label>
+              <select id="f-ocup" name="ocupacao"><option value="nao">Ainda não sei</option><option value="single">Individual</option><option value="duplo">Duplo</option><option value="triplo">Triplo (a pedido)</option><option value="quadruplo">Quádruplo (a pedido)</option></select></div>
+          </div>
+          <fieldset class="seg field"><legend>Programa</legend>
+            <div class="seg__row"><input type="radio" name="programa" id="r-cv" value="com-voos" checked><label for="r-cv">Com voos</label><input type="radio" name="programa" id="r-sv" value="sem-voos"><label for="r-sv">Sem voos</label></div></fieldset>
+          <div class="field" data-airport><label for="f-air">Aeroporto de partida</label>
+            <select id="f-air" name="aeroporto"><option value="">Escolhe…</option><option value="Lisboa">Lisboa</option><option value="Porto">Porto</option></select><div class="err"></div></div>
+        </div>
+
+        <div class="field"><label for="f-msg" id="msg-lbl">Mensagem</label><textarea id="f-msg" name="mensagem"></textarea><small id="msg-hint"></small><div class="err">Escreve uma pequena mensagem.</div></div>
+
+        <div class="hp" aria-hidden="true"><label>Não preencher<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+        <div class="consent">
+          <h4>Privacidade</h4>
+          <label class="chk"><input type="checkbox" id="f-priv" name="privacidade" required><span>Li a <a class="link" href="https://cruisepadel.pt/politica-de-privacidade" target="_blank" rel="noopener">informação sobre privacidade</a> e percebo que os meus dados servem para responder a este pedido. {{p:Texto legal por rever.|Rever a política de privacidade (campos «a preencher») e a base legal do contacto pré-contratual}}</span></label>
+          <div class="field" style="margin:-6px 0 8px"><div class="err">Precisamos que confirmes que leste a informação sobre privacidade.</div></div>
+          <label class="chk"><input type="checkbox" id="f-mkt" name="marketing"><span>Quero receber novidades e ofertas do Cruise Padel e da Famatour. <em>(Opcional. Não é preciso para o teu pedido e podes cancelar quando quiseres.)</em></span></label>
+        </div>
+
+        <div class="fm-err" role="alert"></div>
+        <button class="btn" type="submit" style="width:100%;margin-top:14px"><span id="submit-lbl">Pedir reserva</span></button>
+      </form>
+
+      <div class="done" role="status" aria-live="polite">
+        <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#050B3D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></div>
+        <h3>Recebido!</h3>
+        <p class="lede" style="margin-inline:auto" id="done-lead"></p>
+        <p>O pedido fica <strong>sujeito a confirmação de disponibilidade pela Famatour</strong>. Vamos responder para o email que indicaste.</p>
+        <div class="sum"></div>
+        <p class="demo" style="background:#fff3cd;border-radius:10px;padding:12px;font-weight:600;color:#5c4400"><strong>Modo de demonstração:</strong> o formulário ainda não está ligado a nenhum email ou sistema e este pedido não foi enviado.</p>
+        <p><a class="link link--arrow" href="/itinerario/">Ver o itinerário</a> · <a class="link link--arrow" href="/faq/">Perguntas frequentes</a></p>
+      </div>
+    </div>
+  </div>
+</section>
