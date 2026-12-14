@@ -73,13 +73,13 @@ h3 { font-size: clamp(1.5rem, 2.2vw, 1.9rem); line-height: 1.12; }
   display: inline-flex; align-items: center; justify-content: center;
   min-height: 52px; padding: 14px 28px; border-radius: 2px;
   font: 600 0.95rem/1.2 var(--sans); letter-spacing: 0.01em; text-decoration: none;
-  border: 1.5px solid var(--azul); transition: background-color .2s, color .2s;
+  border: 1.5px solid var(--titulo); transition: background-color .2s, color .2s;
 }
-.btn--primario { background: var(--azul); color: var(--fundo); }
+.btn--primario { background: var(--titulo); color: var(--fundo); }
 .btn--primario:hover { background: var(--ardosia); border-color: var(--ardosia); }
 
 .link-sec, .seta {
-  font-weight: 600; font-size: 0.95rem; color: var(--azul); text-decoration: none;
+  font-weight: 600; font-size: 0.95rem; color: var(--titulo); text-decoration: none;
   background: linear-gradient(var(--coral), var(--coral)) 0 100% / 100% 2px no-repeat;
   padding-bottom: 4px; transition: background-size .2s;
 }
@@ -112,9 +112,9 @@ h3 { font-size: clamp(1.5rem, 2.2vw, 1.9rem); line-height: 1.12; }
 /* ===== Cabeçalho ===== */
 .topo { position: sticky; top: 0; z-index: 50; background: rgba(247,247,245,.96); border-bottom: 1px solid var(--linha); }
 .topo__in { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: var(--topo-h); }
-.topo__nome { font-family: var(--serif); font-size: 1.6rem; text-decoration: none; color: var(--azul); line-height: 1; }
+.topo__nome { font-family: var(--serif); font-size: 1.6rem; text-decoration: none; color: var(--titulo); line-height: 1; }
 .topo__nav { display: flex; gap: clamp(18px, 3vw, 40px); }
-.topo__nav a { font-size: 0.9rem; font-weight: 500; text-decoration: none; color: var(--azul); padding: 6px 0; background: linear-gradient(var(--coral), var(--coral)) 0 100% / 0 2px no-repeat; transition: background-size .2s; }
+.topo__nav a { font-size: 0.9rem; font-weight: 500; text-decoration: none; color: var(--titulo); padding: 6px 0; background: linear-gradient(var(--coral), var(--coral)) 0 100% / 0 2px no-repeat; transition: background-size .2s; }
 .topo__nav a:hover { background-size: 100% 2px; }
 @media (max-width: 640px) {
   .topo { position: static; }
@@ -207,7 +207,7 @@ a[hidden], [data-link][hidden] { display: none; }
   background: transparent; border: 0; cursor: pointer; padding: 0;
 }
 .ep__play span {
-  display: inline-flex; align-items: center; gap: 10px; background: var(--azul); color: var(--fundo);
+  display: inline-flex; align-items: center; gap: 10px; background: var(--titulo); color: var(--fundo);
   padding: 12px 20px; font: 600 .9rem/1 var(--sans);
 }
 .ep__play span::before { content: ""; border-left: 11px solid currentColor; border-top: 7px solid transparent; border-bottom: 7px solid transparent; }
