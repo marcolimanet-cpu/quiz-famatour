@@ -4,10 +4,10 @@
 - [x] Email de contacto, Famatour e Cruise Lovers: confirmados.
 
 ## Fornecer
-- [ ] 7 fotografias (a da abertura, Amazónia, Islândia, Japão, Ilhas Gregas e capa do Cruise Padel já estão) (ver `docs/IMAGENS.md`) + textos alternativos.
+- [ ] 6 fotografias (a da abertura e as de Amazónia, Islândia, Japão, Ilhas Gregas e Caraíbas já estão): Golfo Pérsico, Cruise Padel (jogos e grupo) e 3 miniaturas (ver `docs/IMAGENS.md`) + textos alternativos.
 - [ ] Rever `img/partilha.jpg` (agora é um recorte da fotografia da abertura).
 - [ ] Links dos 3 episódios do Diário de Bordo (`episodios`). Sem link, aparece «Em breve».
-- [ ] Frase «O meu papel» de cada projeto (`papel`): Amazónia, Japão, Islândia, Ilhas Gregas, Golfo Pérsico, Cruise Padel e caso Cruise Padel.
+- [ ] Frase «O meu papel» de cada projeto (`papel`): Amazónia, Japão, Islândia, Ilhas Gregas, Golfo Pérsico, Caraíbas e caso Cruise Padel.
 - [ ] Biografia curta para imprensa, fotografia de divulgação e seleção de entrevistas (`imprensa`). Cada recurso só aparece quando existir.
 
 ## Rever

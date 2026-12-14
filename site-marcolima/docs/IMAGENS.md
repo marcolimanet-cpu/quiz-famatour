@@ -13,7 +13,7 @@ Usar apenas fotografias reais: do Marco, das viagens e dos projetos. Nada de ban
 | `islandia` | Projeto Islândia | 4:3 | 1200 px | **Já colocada** (`img/islandia.jpg`). |
 | `ilhasGregas` | Projeto Ilhas Gregas | 4:3 | 1000 px | **Já colocada** (`img/ilhas-gregas.jpg`, recorte de uma fotografia vertical). |
 | `golfoPersico` | Projeto Golfo Pérsico | 4:3 | 1200 px | Fotografia da viagem ao Golfo Pérsico. |
-| `padel` | Projeto Cruise Padel (cartão) | 4:3 | 800 px | **Já colocada** (`img/cruise-padel.jpg`, recorte de uma fotografia vertical com um navio MSC ao fundo). Confirmar que é o navio do Cruise Padel. |
+| `caraibas` | Projeto Caraíbas | 4:3 | 800 px | **Já colocada** (`img/caraibas.jpg`, recorte de uma fotografia vertical). |
 | `padelJogos` | Caso Cruise Padel | 3:2 | 1500 px | Jogos em terra. |
 | `padelGrupo` | Caso Cruise Padel | 3:2 | 1500 px | O grupo a bordo. |
 | `ep0`, `ep1`, `ep2` | Diário de Bordo | 16:9 | 1280 px | Miniaturas dos três episódios. |
