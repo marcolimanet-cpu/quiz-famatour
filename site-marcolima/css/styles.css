@@ -77,6 +77,8 @@ h3 { font-size: clamp(1.5rem, 2.2vw, 1.9rem); line-height: 1.12; }
 }
 .btn--primario { background: var(--titulo); color: var(--fundo); }
 .btn--primario:hover { background: var(--ardosia); border-color: var(--ardosia); }
+.btn--linha { background: transparent; color: var(--titulo); border-width: 1px; }
+.btn--linha:hover { background: var(--titulo); color: var(--fundo); }
 
 .link-sec, .seta {
   font-weight: 600; font-size: 0.95rem; color: var(--titulo); text-decoration: none;

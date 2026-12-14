@@ -65,7 +65,10 @@ window.SITE_CONFIG = {
 
     ep0:         { src: "img/diario-virgin.jpg", alt: "Marco Lima a falar para a câmara, sentado a uma mesa, em frente a uma estante com maquetas de navios e uma boia com a inscrição Cruise Lovers", focus: "50% 40%", w: 1200, h: 900 },
     ep1:         { src: "img/diario-valletta.jpg", alt: "Marco Lima, de t-shirt preta e mãos juntas, em frente a uma estante com miniaturas de navios.", focus: "50% 30%", w: 1200, h: 900 },
-    ep2:         { src: "img/diario-desde.jpg", alt: "Marco Lima, de fato azul e mãos cruzadas, em frente a uma estante com miniaturas de navios.", focus: "50% 30%", w: 1200, h: 900 }
+    ep2:         { src: "img/diario-desde.jpg", alt: "Marco Lima, de fato azul e mãos cruzadas, em frente a uma estante com miniaturas de navios.", focus: "50% 30%", w: 1200, h: 900 },
+    ep3:         { src: "img/diario-4.jpg", alt: "Marco Lima, de t-shirt preta e mãos juntas, em frente a uma estante com miniaturas de navios.", focus: "50% 30%", w: 1200, h: 900 },
+    ep4:         { src: "img/diario-5.jpg", alt: "Marco Lima, de fato azul, sentado a uma mesa, a falar para a câmara, com uma boia Cruise Lovers atrás.", focus: "50% 35%", w: 1200, h: 900 },
+    ep5:         { src: "img/diario-6.jpg", alt: "Marco Lima, de casaco bege, sentado a uma mesa, a falar para a câmara, com uma boia Cruise Lovers atrás.", focus: "50% 35%", w: 1200, h: 900 }
   },
 
   /*
