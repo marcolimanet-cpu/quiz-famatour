@@ -54,7 +54,7 @@ window.SITE_CONFIG = {
     golfoPersico:{ src: "img/golfo-persico.jpg", alt: "Marco Lima, de chapéu, óculos de sol e braços cruzados, diante de uma longa colunata branca com colunas douradas e um espelho de água", focus: "50% 50%", w: 901, h: 676 },
     caraibas:    { src: "img/caraibas.jpg", alt: "Marco Lima, de boné e óculos de sol, numa praia de areia clara com um grande navio de cruzeiro atracado ao fundo", focus: "50% 50%", w: 803, h: 602 },
 
-    summitPrincipal: { src: "", alt: "", focus: "50% 50%", w: 1500, h: 1000 },
+    summitPrincipal: { src: "img/summit-2025.jpg", alt: "Marco Lima, de microfone na mão, a falar num painel do Cruise Lovers Summit 2025, com o ecrã do evento por cima", focus: "40% 55%", w: 1500, h: 1000 },
     summit1:     { src: "", alt: "", focus: "50% 50%", w: 1000, h: 750 },
     summit2:     { src: "", alt: "", focus: "50% 50%", w: 1000, h: 750 },
     summit3:     { src: "", alt: "", focus: "50% 50%", w: 1000, h: 750 },
