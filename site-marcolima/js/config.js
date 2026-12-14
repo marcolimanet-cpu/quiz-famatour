@@ -46,7 +46,7 @@ window.SITE_CONFIG = {
     japao:       { src: "img/japao.jpg", alt: "Marco Lima, de chapéu e óculos de sol, a caminhar diante de um portão vermelho e dourado de um templo japonês", focus: "50% 50%", w: 900, h: 675 },
     islandia:    { src: "img/islandia.jpg", alt: "Marco Lima, de óculos de sol e braços abertos, sobre as rochas junto a uma grande cascata na Islândia", focus: "50% 50%", w: 1200, h: 900 },
     ilhasGregas: { src: "img/ilhas-gregas.jpg", alt: "Marco Lima, de chapéu, óculos de sol e braços cruzados, com uma baía azul e um navio de cruzeiro ao fundo", focus: "50% 50%", w: 1000, h: 750 },
-    golfoPersico:{ src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
+    golfoPersico:{ src: "img/golfo-persico.jpg", alt: "Marco Lima, de chapéu, óculos de sol e braços cruzados, diante de uma longa colunata branca com colunas douradas e um espelho de água", focus: "50% 50%", w: 901, h: 676 },
     caraibas:    { src: "img/caraibas.jpg", alt: "Marco Lima, de boné e óculos de sol, numa praia de areia clara com um grande navio de cruzeiro atracado ao fundo", focus: "50% 50%", w: 803, h: 602 },
 
     padelJogos:  { src: "", alt: "", focus: "50% 50%", w: 1500, h: 1000 },
