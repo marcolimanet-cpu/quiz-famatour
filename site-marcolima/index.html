@@ -216,7 +216,7 @@
 
           <p class="viagem">
             <span>A pensar numa viagem?</span>
-            <a class="seta" href="#organizar">Quero organizar um cruzeiro</a>
+            <a class="seta" href="#" data-mailto-viagem>Quero organizar um cruzeiro</a>
           </p>
         </div>
 
@@ -241,54 +241,6 @@
             </div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- 7. PEDIDO DE VIAGEM (formulário) -->
-    <section class="sec sec--alt" id="organizar" aria-labelledby="t-organizar">
-      <div class="wrap organizar">
-        <div class="organizar__cab">
-          <p class="eyebrow">Viagens</p>
-          <h2 id="t-organizar">Quero organizar um cruzeiro.</h2>
-          <p class="cab__nota">Conta-me o que tens em mente: o destino, o grupo, a ocasião. Os pedidos de viagem seguem para a Famatour, a agência que dirijo.</p>
-          <p class="cab__nota"><a class="seta" href="#" data-link="famatour" target="_blank" rel="noopener">Conhecer a Famatour<span class="sr-only"> (abre num novo separador)</span></a></p>
-        </div>
-
-        <form class="form" id="form-pedido" novalidate>
-          <div class="campo">
-            <label for="f-nome">Nome</label>
-            <input id="f-nome" name="nome" type="text" autocomplete="name" required>
-            <p class="erro" id="e-nome" hidden></p>
-          </div>
-          <div class="campo">
-            <label for="f-email">Email</label>
-            <input id="f-email" name="email" type="email" autocomplete="email" required>
-            <p class="erro" id="e-email" hidden></p>
-          </div>
-          <div class="campo">
-            <label for="f-tel">Contacto telefónico <span class="opc">(opcional)</span></label>
-            <input id="f-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel">
-          </div>
-          <div class="campo">
-            <label for="f-desc">O que pretendes</label>
-            <textarea id="f-desc" name="descricao" rows="6" required></textarea>
-            <p class="erro" id="e-desc" hidden></p>
-          </div>
-          <!-- Anti-spam: campo que as pessoas não veem; se vier preenchido, o pedido é ignorado. -->
-          <div class="armadilha" aria-hidden="true">
-            <label for="f-site">Não preencher</label>
-            <input id="f-site" name="website" type="text" tabindex="-1" autocomplete="off">
-          </div>
-          <div class="campo campo--check">
-            <input id="f-ok" name="consentimento" type="checkbox" required>
-            <label for="f-ok">Aceito que os meus dados sejam usados para responder a este pedido.</label>
-            <p class="erro" id="e-ok" hidden></p>
-          </div>
-          <div class="acoes">
-            <button class="btn btn--primario" type="submit">Enviar pedido</button>
-          </div>
-          <p class="estado" id="form-estado" role="status" aria-live="polite" tabindex="-1"></p>
-        </form>
       </div>
     </section>
   </main>

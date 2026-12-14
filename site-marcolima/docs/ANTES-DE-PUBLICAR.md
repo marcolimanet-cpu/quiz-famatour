@@ -2,8 +2,6 @@
 
 ## Confirmar
 - [x] Email de contacto, Famatour e Cruise Lovers: confirmados.
-- [ ] Formulário «Quero organizar um cruzeiro»: criar o webhook (Make.com) e colocá-lo em `formulario.endpoint`. Até lá, abre o email do visitante.
-- [ ] Política de privacidade: o formulário recolhe dados pessoais; acrescentar a ligação à política e ao texto de consentimento.
 
 ## Fornecer
 - [ ] 9 fotografias (a da abertura já está) (ver `docs/IMAGENS.md`) + textos alternativos.

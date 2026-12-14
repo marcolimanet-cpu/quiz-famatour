@@ -22,6 +22,14 @@
     a.href = "mailto:" + ct.email + (q.length ? "?" + q.join("&") : "");
   });
 
+  /* ---- Pedido de viagem: email com guia ---- */
+  var vg = C.viagem || {};
+  $$("[data-mailto-viagem]").forEach(function (a) {
+    if (!ct.email) { a.hidden = true; return; }
+    a.href = "mailto:" + ct.email + "?subject=" + encodeURIComponent(vg.assunto || "Quero organizar um cruzeiro") +
+             (vg.corpo ? "&body=" + encodeURIComponent(vg.corpo) : "");
+  });
+
   /* ---- Fotografias ---- */
   function setImg(fig, cfg, eager) {
     if (!cfg || !cfg.src) return false;
@@ -124,53 +132,6 @@
     if (ul.children.length) { $('[data-recurso="entrevistas"]').hidden = false; algum = true; }
   }
   if (algum) $("[data-recursos]").hidden = false;
-
-  /* ---- Formulário de pedido ---- */
-  var form = $("#form-pedido");
-  if (form) {
-    var F = C.formulario || {};
-    var estado = $("#form-estado");
-    var regras = [
-      ["f-nome", "e-nome", function (v) { return v.trim() ? "" : "Indica o teu nome."; }],
-      ["f-email", "e-email", function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) ? "" : "Indica um email válido."; }],
-      ["f-desc", "e-desc", function (v) { return v.trim().length >= 10 ? "" : "Descreve brevemente o que pretendes."; }],
-      ["f-ok", "e-ok", function (v, el) { return el.checked ? "" : "Para enviar, é preciso aceitar."; }]
-    ];
-    function validar() {
-      var primeiro = null;
-      regras.forEach(function (r) {
-        var el = document.getElementById(r[0]), er = document.getElementById(r[1]);
-        var msg = r[2](el.value, el);
-        er.textContent = msg; er.hidden = !msg;
-        if (msg) { el.setAttribute("aria-invalid", "true"); el.setAttribute("aria-describedby", r[1]); if (!primeiro) primeiro = el; }
-        else { el.removeAttribute("aria-invalid"); }
-      });
-      if (primeiro) primeiro.focus();
-      return !primeiro;
-    }
-    function aviso(txt, erro) { estado.textContent = txt; estado.className = "estado" + (erro ? " estado--erro" : " estado--ok"); }
-    function viaEmail(d) {
-      var corpo = "Nome: " + d.nome + "\nEmail: " + d.email + "\nTelefone: " + (d.telefone || "—") + "\n\n" + d.descricao;
-      location.href = "mailto:" + F.destino + "?subject=" + encodeURIComponent(F.assunto || "Pedido de cruzeiro") + "&body=" + encodeURIComponent(corpo);
-      aviso("A abrir o teu programa de email. Se nada acontecer, escreve para " + F.destino + ".", false);
-    }
-    form.addEventListener("submit", function (ev) {
-      ev.preventDefault();
-      if ($("#f-site").value) return;                       /* armadilha anti-spam */
-      if (!validar()) return;
-      var d = {
-        nome: $("#f-nome").value.trim(), email: $("#f-email").value.trim(),
-        telefone: $("#f-tel").value.trim(), descricao: $("#f-desc").value.trim(),
-        origem: "marcolima.pt", criadoEm: new Date().toISOString()
-      };
-      if (!F.endpoint) { viaEmail(d); return; }
-      var btn = $("button[type=submit]", form); btn.disabled = true; aviso("A enviar…", false);
-      fetch(F.endpoint, { method: "POST", headers: { "Accept": "application/json" }, body: new URLSearchParams(d) })
-        .then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); aviso("Pedido enviado. Obrigado! Respondo-te em breve.", false); })
-        .catch(function () { aviso("Não foi possível enviar o pedido. Escreve-me diretamente para " + F.destino + ".", true); })
-        .then(function () { btn.disabled = false; estado.focus(); });
-    });
-  }
 
   /* ---- Ano no rodapé ---- */
   var ano = $("#ano"); if (ano) ano.textContent = new Date().getFullYear();

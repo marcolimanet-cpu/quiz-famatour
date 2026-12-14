@@ -23,17 +23,12 @@ window.SITE_CONFIG = {
   },
 
   /*
-    ---------- Formulário «Quero organizar um cruzeiro» ----------
-    endpoint: endereço que recebe o pedido (POST). Recomendado: um webhook do Make.com
-              (cenário: "Custom webhook" → "Enviar email" para o endereço abaixo).
-              Campos enviados: nome, email, telefone, descricao, origem, criadoEm.
-              Vazio = ao enviar, abre o programa de email do visitante já preenchido (alternativa sem serviço externo).
-    destino:  email que recebe os pedidos (usado na alternativa acima e na mensagem de erro).
+    ---------- «Quero organizar um cruzeiro» ----------
+    Abre um email para contact.email, já com assunto e um guia do que a pessoa deve indicar.
   */
-  formulario: {
-    endpoint: "",
-    destino: "marcolima@famatour.pt",
-    assunto: "Pedido de cruzeiro — marcolima.pt"
+  viagem: {
+    assunto: "Quero organizar um cruzeiro",
+    corpo: "Olá Marco,\n\nQuero organizar um cruzeiro.\n\nNome:\nTelefone:\nDestino ou ideia:\nNúmero de pessoas:\nQuando:\n\nMais detalhes:\n"
   },
 
   /*
