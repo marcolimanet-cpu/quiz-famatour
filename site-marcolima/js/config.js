@@ -44,7 +44,7 @@ window.SITE_CONFIG = {
 
     amazonia:    { src: "img/amazonia.jpg", alt: "Marco Lima, de boné do Cruise Lovers e casaco impermeável, debruçado num muro verde em frente a uma casa lilás com uma arara decorativa na parede", focus: "50% 50%", w: 900, h: 675 },
     japao:       { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
-    islandia:    { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
+    islandia:    { src: "img/islandia.jpg", alt: "Marco Lima, de óculos de sol e braços abertos, sobre as rochas junto a uma grande cascata na Islândia", focus: "50% 50%", w: 1200, h: 900 },
     ilhasGregas: { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
     golfoPersico:{ src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
     padel:       { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
