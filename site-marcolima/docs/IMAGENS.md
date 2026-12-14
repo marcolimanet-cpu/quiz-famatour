@@ -8,7 +8,7 @@ Usar apenas fotografias reais: do Marco, das viagens e dos projetos. Nada de ban
 | Chave (config) | Onde aparece | Proporção | Largura | Que fotografia |
 |---|---|---|---|---|
 | `hero` | Abertura | 4:5 vertical | 1200 px | **Já colocada** (`img/hero.jpg`). |
-| `amazonia` | Projeto Amazónia | 4:3 | 1200 px | Iberostar Grand Amazon ou Presidente Figueiredo. |
+| `amazonia` | Projeto Amazónia | 4:3 | 900 px | **Já colocada** (`img/amazonia.jpg`, recorte da fotografia do Marco com a arara). Ideal: acrescentar uma do navio no rio. |
 | `japao` | Projeto Japão | 4:3 | 1200 px | Celebrity Millennium ou o grupo em Tóquio. |
 | `islandia` | Projeto Islândia | 4:3 | 1200 px | Fotografia da viagem à Islândia. |
 | `ilhasGregas` | Projeto Ilhas Gregas | 4:3 | 1200 px | Fotografia da viagem às Ilhas Gregas. |

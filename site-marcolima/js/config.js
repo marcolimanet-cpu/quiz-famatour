@@ -42,7 +42,7 @@ window.SITE_CONFIG = {
   images: {
     hero:        { src: "img/hero.jpg", alt: "Marco Lima sorri para a câmara, de óculos e camisa escura, em frente à estrutura iluminada de um navio de cruzeiro ao entardecer", focus: "50% 60%", focusMobile: "50% 58%", w: 1066, h: 1600 },
 
-    amazonia:    { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
+    amazonia:    { src: "img/amazonia.jpg", alt: "Marco Lima, de boné do Cruise Lovers e casaco impermeável, debruçado num muro verde em frente a uma casa lilás com uma arara decorativa na parede", focus: "50% 50%", w: 900, h: 675 },
     japao:       { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
     islandia:    { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
     ilhasGregas: { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
