@@ -54,7 +54,7 @@ window.SITE_CONFIG = {
     f1:          { src: "img/f1-abu-dhabi.jpg", alt: "Marco Lima, de chapéu, óculos de sol e camisa coral, de braços cruzados, ao lado de um monolugar de Fórmula 1 com as cores da MSC exposto no convés de um navio", focus: "50% 50%", w: 1400, h: 1050 },
     realty:      { src: "img/realty-one-group.jpg", alt: "Grande grupo de pessoas reunido num salão do navio, com duas bandeiras amarelas da Realty ONE Group", focus: "50% 50%", w: 1400, h: 1050 },
 
-    ep0:         { src: "", alt: "", focus: "50% 50%", w: 1280, h: 720 },
+    ep0:         { src: "img/diario-virgin.jpg", alt: "Marco Lima a falar para a câmara, sentado a uma mesa, em frente a uma estante com maquetas de navios e uma boia com a inscrição Cruise Lovers", focus: "50% 40%", w: 1280, h: 720 },
     ep1:         { src: "", alt: "", focus: "50% 50%", w: 1280, h: 720 },
     ep2:         { src: "", alt: "", focus: "50% 50%", w: 1280, h: 720 }
   },

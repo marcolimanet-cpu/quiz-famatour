@@ -4,7 +4,7 @@
 - [x] Email de contacto, Famatour e Cruise Lovers: confirmados.
 
 ## Fornecer
-- [ ] 4 fotografias: Cruise Padel (jogos em terra) e as 3 miniaturas dos episódios. As dos cartões e a da abertura já estão. Cada uma com a frase do que mostra (texto alternativo).
+- [ ] 3 fotografias: Cruise Padel (jogos em terra) e as miniaturas dos episódios 2 e 3. As dos cartões e a da abertura já estão. Cada uma com a frase do que mostra (texto alternativo).
 - [ ] Rever `img/partilha.jpg` (agora é um recorte da fotografia da abertura).
 - [ ] Links dos 3 episódios do Diário de Bordo (`episodios`). Sem link, aparece «Em breve».
 - [ ] Frase «O meu papel» de cada projeto (`papel`): Amazónia, Japão, Islândia, Ilhas Gregas, Golfo Pérsico, Caraíbas, casos Cruise Padel, Fórmula 1 e Realty ONE Group.
