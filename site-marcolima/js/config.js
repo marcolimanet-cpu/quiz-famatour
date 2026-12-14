@@ -10,21 +10,30 @@ window.SITE_CONFIG = {
 
   /* ---------- Contacto ---------- */
   contact: {
-    // POR CONFIRMAR: endereço de email que recebe os pedidos de entrevistas, eventos e parcerias.
-    email: "contacto@marcolima.pt",
+    // Recebe os contactos de entrevistas, eventos e parcerias.
+    email: "marcolima@famatour.pt",
     assunto: "Contacto através de marcolima.pt",
     corpo: "Olá Marco,\n\nEstou a preparar:\n\nGostava de fazer contigo:\n\n"
   },
 
   /* ---------- Ligações das marcas ---------- */
   links: {
-    // POR CONFIRMAR: endereço oficial da Famatour.
     famatour: "https://www.famatour.pt",
-    // POR CONFIRMAR: endereço do Cruise Lovers. Vazio = a ligação não aparece.
-    cruiseLovers: "",
-    // Destino do «Quero organizar um cruzeiro». Por defeito, o site da Famatour.
-    // Se existir uma página de pedido de proposta, colocar aqui o endereço dessa página.
-    organizarCruzeiro: "https://www.famatour.pt"
+    cruiseLovers: "https://www.cruiselovers.pt"   // vazio = a ligação não aparece
+  },
+
+  /*
+    ---------- Formulário «Quero organizar um cruzeiro» ----------
+    endpoint: endereço que recebe o pedido (POST). Recomendado: um webhook do Make.com
+              (cenário: "Custom webhook" → "Enviar email" para o endereço abaixo).
+              Campos enviados: nome, email, telefone, descricao, origem, criadoEm.
+              Vazio = ao enviar, abre o programa de email do visitante já preenchido (alternativa sem serviço externo).
+    destino:  email que recebe os pedidos (usado na alternativa acima e na mensagem de erro).
+  */
+  formulario: {
+    endpoint: "",
+    destino: "marcolima@famatour.pt",
+    assunto: "Pedido de cruzeiro — marcolima.pt"
   },
 
   /*

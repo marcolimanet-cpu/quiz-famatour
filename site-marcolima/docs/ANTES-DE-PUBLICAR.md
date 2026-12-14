@@ -1,10 +1,9 @@
 # Antes de publicar
 
 ## Confirmar
-- [ ] Email de contacto (`contact.email` em `js/config.js`; agora `contacto@marcolima.pt`, provisório).
-- [ ] Endereço da Famatour (`links.famatour`; agora `https://www.famatour.pt`).
-- [ ] Endereço do Cruise Lovers (`links.cruiseLovers`; vazio, por isso a ligação está escondida).
-- [ ] Destino do «Quero organizar um cruzeiro» (`links.organizarCruzeiro`; agora a Famatour; idealmente uma página de pedido de proposta).
+- [x] Email de contacto, Famatour e Cruise Lovers: confirmados.
+- [ ] Formulário «Quero organizar um cruzeiro»: criar o webhook (Make.com) e colocá-lo em `formulario.endpoint`. Até lá, abre o email do visitante.
+- [ ] Política de privacidade: o formulário recolhe dados pessoais; acrescentar a ligação à política e ao texto de consentimento.
 
 ## Fornecer
 - [ ] 10 fotografias (ver `docs/IMAGENS.md`) + textos alternativos.
