@@ -47,7 +47,7 @@ window.SITE_CONFIG = {
     islandia:    { src: "img/islandia.jpg", alt: "Marco Lima, de óculos de sol e braços abertos, sobre as rochas junto a uma grande cascata na Islândia", focus: "50% 50%", w: 1200, h: 900 },
     ilhasGregas: { src: "img/ilhas-gregas.jpg", alt: "Marco Lima, de chapéu e óculos de sol, sentado à porta de uma casa caiada de branco, com porta e janela turquesa", focus: "50% 50%", w: 1066, h: 800 },
     golfoPersico:{ src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
-    padel:       { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
+    padel:       { src: "img/cruise-padel.jpg", alt: "Marco Lima, de boné e óculos de sol, numa praia de areia clara com um grande navio de cruzeiro atracado ao fundo", focus: "50% 50%", w: 803, h: 602 },
 
     padelJogos:  { src: "", alt: "", focus: "50% 50%", w: 1500, h: 1000 },
     padelGrupo:  { src: "", alt: "", focus: "50% 40%", w: 1500, h: 1000 },
