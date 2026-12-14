@@ -22,9 +22,9 @@ window.SITE_CONFIG = {
     cruiseLovers: "https://www.cruiselovers.pt",  // vazio = a ligação não aparece
     // Redes pessoais (secção Contactos). Cola o endereço completo; vazio = a linha não aparece.
     whatsapp: "https://wa.me/351918969613",
-    linkedin: "",
-    instagram: "",
-    facebook: ""
+    linkedin: "https://www.linkedin.com/in/marcolimapt/",
+    instagram: "https://www.instagram.com/marcolima.pt/",
+    facebook: "https://www.facebook.com/marco.lima.735"
   },
 
   /*

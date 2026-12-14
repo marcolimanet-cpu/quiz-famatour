@@ -233,9 +233,10 @@ a[hidden], [data-link][hidden] { display: none; }
 .temas li { counter-increment: t; display: grid; grid-template-columns: 2.2rem 1fr; gap: 8px; padding: 18px 0; border-bottom: 1px solid var(--linha); font-family: var(--serif); font-size: clamp(1.4rem, 2.3vw, 1.75rem); line-height: 1.2; }
 .temas li::before { content: counter(t, decimal-leading-zero); font-family: var(--sans); font-size: .8rem; font-weight: 600; color: var(--ardosia); padding-top: .6em; }
 .canais { border-top: 2px solid var(--azul); }
-.canais li { display: grid; grid-template-columns: 7.5rem 1fr; gap: 8px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid var(--linha); }
+.canais li { display: grid; grid-template-columns: 9rem 1fr; gap: 8px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid var(--linha); }
+@media (max-width: 520px) { .canais li { grid-template-columns: 1fr; gap: 2px; } }
 .canais li[hidden] { display: none; }
-.canais__nome { font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ardosia); }
+.canais__nome { white-space: nowrap; font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ardosia); }
 .canais__valor { font-family: var(--serif); font-size: clamp(1.3rem, 2.1vw, 1.6rem); line-height: 1.2; color: var(--titulo); overflow-wrap: anywhere; text-decoration: none; background: linear-gradient(var(--coral), var(--coral)) 0 100% / 0 2px no-repeat; transition: background-size .15s; }
 .canais__valor:hover { background-size: 100% 2px; }
 .recursos { margin-top: 3rem; }

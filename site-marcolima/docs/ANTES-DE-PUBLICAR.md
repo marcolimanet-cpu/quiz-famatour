@@ -16,5 +16,3 @@
 - [ ] Descrições curtas dos 3 episódios (em `index.html`): foram escritas a partir dos títulos, sem conteúdo adicional. Ajustar ao que realmente se diz em cada um.
 - [ ] Percurso (em `index.html`): usa apenas os factos fornecidos; acrescentar detalhe pessoal se fizer sentido.
 - [ ] Testemunhos, distinções, logótipos de imprensa e números adicionais: não incluídos, por não haver material confirmado.
-
-- **Redes sociais (secção Contactos):** colar em `js/config.js` (`links.linkedin`, `links.instagram`, `links.facebook`) os endereços completos. Enquanto estiverem vazios, essas linhas não aparecem. O WhatsApp já está ligado a +351 918 969 613.
