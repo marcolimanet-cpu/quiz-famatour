@@ -15,6 +15,7 @@ Usar apenas fotografias reais: do Marco, das viagens e dos projetos. Nada de ban
 | `golfoPersico` | Projeto Golfo Pérsico | 4:3 | 900 px | **Já colocada** (`img/golfo-persico.jpg`, recorte de uma fotografia vertical). |
 | `caraibas` | Projeto Caraíbas | 4:3 | 800 px | **Já colocada** (`img/caraibas.jpg`, recorte de uma fotografia vertical). |
 | `padelJogos` | Caso Cruise Padel | 3:2 | 1500 px | Jogos em terra. |
+| `realty` | Caso Realty ONE Group | 4:3 | 1400 px | **Já colocada** (`img/realty-one-group.jpg`). |
 | `f1` | Caso Fórmula 1 em Abu Dhabi | 4:3 | 1400 px | **Já colocada** (`img/f1-abu-dhabi.jpg`). |
 | `padelGrupo` | Caso Cruise Padel (foto principal) | 3:2 | 1500 px | **Já colocada** (`img/cruise-padel-grupo.jpg`). |
 | `ep0`, `ep1`, `ep2` | Diário de Bordo | 16:9 | 1280 px | Miniaturas dos três episódios. |
