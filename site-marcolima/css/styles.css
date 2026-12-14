@@ -205,7 +205,7 @@ a[hidden], [data-link][hidden] { display: none; }
 .ep h3 { font-size: clamp(1.5rem, 2.2vw, 1.8rem); margin: 1.2rem 0 .6rem; text-wrap: balance; }
 .ep p { max-width: 40ch; }
 .ep__media { position: relative; }
-.slot--ep { --ratio: 16 / 9; --ratio-m: 16 / 9; }
+.slot--ep { --ratio: 4 / 3; --ratio-m: 4 / 3; }
 .ep__estado { font-size: .8rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--ardosia) !important; margin: 0; }
 .ep__estado:empty { display: none; }
 .ep__play {
