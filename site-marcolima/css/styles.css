@@ -162,7 +162,7 @@ h3 { font-size: clamp(1.5rem, 2.2vw, 1.9rem); line-height: 1.12; }
 .marca__tipo { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ardosia); margin: 0; }
 .marca h3 { font-size: clamp(2.2rem, 4vw, 3.2rem); margin-bottom: 0.4rem; }
 .marca__logo { margin: .5rem 0 1rem; line-height: 0; }
-.marca__logo img { height: clamp(40px, 4vw, 52px); width: auto; max-width: 100%; object-fit: contain; object-position: left center; }
+.marca__logo img { height: clamp(28px, 2.6vw, 36px); width: auto; max-width: 100%; object-fit: contain; object-position: left center; }
 .marca p:not(.marca__tipo) { max-width: 46ch; color: var(--cinza-alt); }
 .marca .seta { justify-self: start; }
 .marca__premio { margin: 1rem 0 1.2rem; padding-left: 14px; border-left: 2px solid var(--coral); font-weight: 600; font-size: 1rem; line-height: 1.4; color: var(--azul) !important; max-width: 52ch; text-wrap: balance; }
