@@ -44,6 +44,9 @@ window.SITE_CONFIG = {
 
     amazonia:    { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
     japao:       { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
+    islandia:    { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
+    ilhasGregas: { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
+    golfoPersico:{ src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
     padel:       { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
 
     padelJogos:  { src: "", alt: "", focus: "50% 50%", w: 1500, h: 1000 },
@@ -63,6 +66,9 @@ window.SITE_CONFIG = {
   papel: {
     amazonia: "",
     japao: "",
+    islandia: "",
+    ilhasGregas: "",
+    golfoPersico: "",
     padel: "",
     "padel-caso": ""
   },

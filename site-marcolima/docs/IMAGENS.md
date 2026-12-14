@@ -10,6 +10,9 @@ Usar apenas fotografias reais: do Marco, das viagens e dos projetos. Nada de ban
 | `hero` | Abertura | 4:5 vertical | 1200 px | **Já colocada** (`img/hero.jpg`). |
 | `amazonia` | Projeto Amazónia | 4:3 | 1200 px | Iberostar Grand Amazon ou Presidente Figueiredo. |
 | `japao` | Projeto Japão | 4:3 | 1200 px | Celebrity Millennium ou o grupo em Tóquio. |
+| `islandia` | Projeto Islândia | 4:3 | 1200 px | Fotografia da viagem à Islândia. |
+| `ilhasGregas` | Projeto Ilhas Gregas | 4:3 | 1200 px | Fotografia da viagem às Ilhas Gregas. |
+| `golfoPersico` | Projeto Golfo Pérsico | 4:3 | 1200 px | Fotografia da viagem ao Golfo Pérsico. |
 | `padel` | Projeto Cruise Padel (cartão) | 4:3 | 1200 px | Imagem de capa do Cruise Padel. |
 | `padelJogos` | Caso Cruise Padel | 3:2 | 1500 px | Jogos em terra. |
 | `padelGrupo` | Caso Cruise Padel | 3:2 | 1500 px | O grupo a bordo. |

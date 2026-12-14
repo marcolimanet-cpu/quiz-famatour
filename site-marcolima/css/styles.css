@@ -181,7 +181,7 @@ a[hidden], [data-link][hidden] { display: none; }
 .proj .slot { --ratio: 4 / 3; --ratio-m: 4 / 3; }
 .papel { margin-top: .8rem; padding-left: 14px; border-left: 2px solid var(--coral); font-size: .95rem; color: var(--ardosia) !important; }
 .papel:empty { display: none; }
-@media (min-width: 760px) { .projetos { grid-template-columns: repeat(3, 1fr); gap: clamp(24px, 3vw, 48px); } }
+@media (min-width: 760px) { .projetos { grid-template-columns: repeat(3, 1fr); gap: clamp(48px, 5vw, 72px) clamp(24px, 3vw, 48px); } }
 
 .caso { display: grid; gap: 40px; padding-top: clamp(40px, 6vw, 72px); border-top: 1px solid var(--linha); }
 .caso h3 { font-size: clamp(1.9rem, 3.4vw, 2.8rem); margin-bottom: 1.4rem; }
