@@ -7,14 +7,14 @@ Usar apenas fotografias reais: do Marco, das viagens e dos projetos. Nada de ban
 
 | Chave (config) | Onde aparece | Proporção | Largura | Que fotografia |
 |---|---|---|---|---|
-| `hero` | Abertura | 4:5 vertical | 1200 px | Marco a bordo, com o mar ou o navio visível. Deixar o rosto na metade superior (ajustar `focus`). |
+| `hero` | Abertura | 4:5 vertical | 1200 px | **Já colocada** (`img/hero.jpg`). |
 | `amazonia` | Projeto Amazónia | 4:3 | 1200 px | Iberostar Grand Amazon ou Presidente Figueiredo. |
 | `japao` | Projeto Japão | 4:3 | 1200 px | Celebrity Millennium ou o grupo em Tóquio. |
 | `padel` | Projeto Cruise Padel (cartão) | 4:3 | 1200 px | Imagem de capa do Cruise Padel. |
 | `padelJogos` | Caso Cruise Padel | 3:2 | 1500 px | Jogos em terra. |
 | `padelGrupo` | Caso Cruise Padel | 3:2 | 1500 px | O grupo a bordo. |
 | `ep0`, `ep1`, `ep2` | Diário de Bordo | 16:9 | 1280 px | Miniaturas dos três episódios. |
-| *(ficheiro `img/partilha.jpg`)* | Pré-visualização ao partilhar o link | 1200×630 | 1200 px | Fotografia real do Marco. **Atualmente é um cartão provisório só com texto.** |
+| *(ficheiro `img/partilha.jpg`)* | Pré-visualização ao partilhar o link | 1200×630 | 1200 px | Fotografia real do Marco. **Atualmente é um recorte da fotografia da abertura.** |
 | `imprensa.fotografia` | Recurso para imprensa | livre | alta resolução | Retrato para divulgação. |
 
 `focus` / `focusMobile` (ex.: `"50% 30%"`) decidem que parte da imagem fica visível quando é cortada: no telemóvel o corte é diferente do computador.

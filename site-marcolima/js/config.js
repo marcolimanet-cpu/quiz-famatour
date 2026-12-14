@@ -45,7 +45,7 @@ window.SITE_CONFIG = {
     w, h:  dimensões reais do ficheiro, para evitar saltos de layout (opcional, recomendado)
   */
   images: {
-    hero:        { src: "", alt: "", focus: "50% 40%", focusMobile: "50% 35%", w: 1200, h: 1500 },
+    hero:        { src: "img/hero.jpg", alt: "Marco Lima sorri para a câmara, de óculos e camisa escura, em frente à estrutura iluminada de um navio de cruzeiro ao entardecer", focus: "50% 60%", focusMobile: "50% 58%", w: 1066, h: 1600 },
 
     amazonia:    { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
     japao:       { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },

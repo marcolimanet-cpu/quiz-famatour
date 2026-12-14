@@ -6,8 +6,8 @@
 - [ ] Política de privacidade: o formulário recolhe dados pessoais; acrescentar a ligação à política e ao texto de consentimento.
 
 ## Fornecer
-- [ ] 10 fotografias (ver `docs/IMAGENS.md`) + textos alternativos.
-- [ ] `img/partilha.jpg` real (1200×630).
+- [ ] 9 fotografias (a da abertura já está) (ver `docs/IMAGENS.md`) + textos alternativos.
+- [ ] Rever `img/partilha.jpg` (agora é um recorte da fotografia da abertura).
 - [ ] Links dos 3 episódios do Diário de Bordo (`episodios`). Sem link, aparece «Em breve».
 - [ ] Frase «O meu papel» de cada projeto (`papel`): Amazónia, Japão, Cruise Padel e caso Cruise Padel.
 - [ ] Biografia curta para imprensa, fotografia de divulgação e seleção de entrevistas (`imprensa`). Cada recurso só aparece quando existir.

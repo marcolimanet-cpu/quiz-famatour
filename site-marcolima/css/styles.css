@@ -118,7 +118,8 @@ h3 { font-size: clamp(1.5rem, 2.2vw, 1.9rem); line-height: 1.12; }
 @media (max-width: 640px) {
   .topo { position: static; }
   .topo__in { flex-direction: column; align-items: flex-start; gap: 6px; padding-block: 14px 10px; }
-  .topo__nav { gap: 6px 20px; flex-wrap: wrap; }
+  .topo__nav { gap: 6px 16px; flex-wrap: wrap; }
+  .topo__nav a { font-size: 0.86rem; }
   html { scroll-padding-top: 12px; }
 }
 
