@@ -45,7 +45,7 @@ window.SITE_CONFIG = {
     amazonia:    { src: "img/amazonia.jpg", alt: "Marco Lima, de boné do Cruise Lovers e casaco impermeável, debruçado num muro verde em frente a uma casa lilás com uma arara decorativa na parede", focus: "50% 50%", w: 900, h: 675 },
     japao:       { src: "img/japao.jpg", alt: "Marco Lima, de chapéu e óculos de sol, a caminhar diante de um portão vermelho e dourado de um templo japonês", focus: "50% 50%", w: 900, h: 675 },
     islandia:    { src: "img/islandia.jpg", alt: "Marco Lima, de óculos de sol e braços abertos, sobre as rochas junto a uma grande cascata na Islândia", focus: "50% 50%", w: 1200, h: 900 },
-    ilhasGregas: { src: "img/ilhas-gregas.jpg", alt: "Marco Lima, de chapéu e óculos de sol, sentado à porta de uma casa caiada de branco, com porta e janela turquesa", focus: "50% 50%", w: 1066, h: 800 },
+    ilhasGregas: { src: "img/ilhas-gregas.jpg", alt: "Marco Lima, de chapéu, óculos de sol e braços cruzados, com uma baía azul e um navio de cruzeiro ao fundo", focus: "50% 50%", w: 1000, h: 750 },
     golfoPersico:{ src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
     caraibas:    { src: "img/caraibas.jpg", alt: "Marco Lima, de boné e óculos de sol, numa praia de areia clara com um grande navio de cruzeiro atracado ao fundo", focus: "50% 50%", w: 803, h: 602 },
 

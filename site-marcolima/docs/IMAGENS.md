@@ -11,7 +11,7 @@ Usar apenas fotografias reais: do Marco, das viagens e dos projetos. Nada de ban
 | `amazonia` | Projeto Amazónia | 4:3 | 900 px | **Já colocada** (`img/amazonia.jpg`, recorte da fotografia do Marco com a arara). Ideal: acrescentar uma do navio no rio. |
 | `japao` | Projeto Japão | 4:3 | 900 px | **Já colocada** (`img/japao.jpg`, recorte de uma fotografia vertical). |
 | `islandia` | Projeto Islândia | 4:3 | 1200 px | **Já colocada** (`img/islandia.jpg`). |
-| `ilhasGregas` | Projeto Ilhas Gregas | 4:3 | 1000 px | **Já colocada** (`img/ilhas-gregas.jpg`, recorte de uma fotografia vertical). |
+| `ilhasGregas` | Projeto Ilhas Gregas | 4:3 | 1000 px | **Já colocada** (`img/ilhas-gregas.jpg`). |
 | `golfoPersico` | Projeto Golfo Pérsico | 4:3 | 1200 px | Fotografia da viagem ao Golfo Pérsico. |
 | `caraibas` | Projeto Caraíbas | 4:3 | 800 px | **Já colocada** (`img/caraibas.jpg`, recorte de uma fotografia vertical). |
 | `padelJogos` | Caso Cruise Padel | 3:2 | 1500 px | Jogos em terra. |
