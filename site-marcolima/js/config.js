@@ -55,9 +55,9 @@ window.SITE_CONFIG = {
     caraibas:    { src: "img/caraibas.jpg", alt: "Marco Lima, de boné e óculos de sol, numa praia de areia clara com um grande navio de cruzeiro atracado ao fundo", focus: "50% 50%", w: 803, h: 602 },
 
     summitPrincipal: { src: "img/summit-premios-2025.jpg", alt: "Sete pessoas em palco, entre elas Marco Lima, a posar com as placas do Cruise Lovers Summit 2025, em frente ao ecrã do evento", focus: "50% 50%", w: 1500, h: 1000 },
-    summit1:     { src: "", alt: "", focus: "50% 50%", w: 1000, h: 750 },
-    summit2:     { src: "", alt: "", focus: "50% 50%", w: 1000, h: 750 },
-    summit3:     { src: "", alt: "", focus: "50% 50%", w: 1000, h: 750 },
+    summit1: { src: "img/summit-palestra.jpg", alt: "Marco Lima a falar ao microfone, sentado, num painel do Cruise Lovers Summit, com a plateia ao fundo", focus: "50% 50%", w: 800, h: 600 },
+    summit2: { src: "img/summit-painel.jpg", alt: "Painel de seis oradores sentados em bancos altos, perante a plateia, num salão do navio durante o Cruise Lovers Summit", focus: "50% 50%", w: 1000, h: 750 },
+    summit3: { src: "img/summit-palco.jpg", alt: "Grupo de convidados em palco, a segurar as placas do Cruise Lovers Summit 2025, em frente ao ecrã do evento", focus: "50% 50%", w: 1000, h: 750 },
     padelJogos:  { src: "", alt: "", focus: "50% 50%", w: 1500, h: 1000 },
     padelGrupo:  { src: "img/cruise-padel-grupo.jpg", alt: "Grupo numeroso, todo vestido de preto, a acenar nas escadas do convés de um navio, atrás de duas bandeiras amarelas do Cruise Padel", focus: "50% 50%", w: 1500, h: 999 },
     f1:          { src: "img/f1-abu-dhabi.jpg", alt: "Marco Lima, de chapéu, óculos de sol e camisa coral, de braços cruzados, ao lado de um monolugar de Fórmula 1 com as cores da MSC exposto no convés de um navio", focus: "50% 50%", w: 1400, h: 1050 },

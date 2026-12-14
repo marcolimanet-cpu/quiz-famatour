@@ -18,7 +18,7 @@ Usar apenas fotografias reais: do Marco, das viagens e dos projetos. Nada de ban
 | `realty` | Caso Realty ONE Group | 4:3 | 1400 px | **Já colocada** (`img/realty-one-group.jpg`). |
 | `f1` | Caso Fórmula 1 em Abu Dhabi | 4:3 | 1400 px | **Já colocada** (`img/f1-abu-dhabi.jpg`). |
 | `summitPrincipal` | Destaque Cruise Lovers Summit (foto grande) | 3:2 | 1500 px | **Já colocada** (`img/summit-premios-2025.jpg`, edição de 2025). |
-| `summit1`, `summit2`, `summit3` | Destaque Cruise Lovers Summit (3 fotos pequenas) | 4:3 | 1000 px | **Faltam.** Convém serem de edições diferentes (2025, 2026) ou de momentos distintos. |
+| `summit1`, `summit2`, `summit3` | Destaque Cruise Lovers Summit (3 fotos pequenas) | 4:3 | 1000 px | **Já colocadas** (`img/summit-palestra.jpg`, `summit-painel.jpg`, `summit-palco.jpg`). A terceira é um recorte da mesma fotografia da principal. |
 | `padelGrupo` | Caso Cruise Padel (foto principal) | 3:2 | 1500 px | **Já colocada** (`img/cruise-padel-grupo.jpg`). |
 | `ep0` (Virgin, **já colocada**), `ep1` (Valletta, **já colocada**), `ep2` (preço «desde», **já colocada**) | Diário de Bordo | 4:3 | 1200 px | Miniaturas dos três episódios. |
 | *(ficheiro `img/partilha.jpg`)* | Pré-visualização ao partilhar o link | 1200×630 | 1200 px | Fotografia real do Marco. **Atualmente é um recorte da fotografia da abertura.** |
