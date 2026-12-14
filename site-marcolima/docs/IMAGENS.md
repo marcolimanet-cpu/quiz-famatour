@@ -15,7 +15,7 @@ Usar apenas fotografias reais: do Marco, das viagens e dos projetos. Nada de ban
 | `golfoPersico` | Projeto Golfo Pérsico | 4:3 | 900 px | **Já colocada** (`img/golfo-persico.jpg`, recorte de uma fotografia vertical). |
 | `caraibas` | Projeto Caraíbas | 4:3 | 800 px | **Já colocada** (`img/caraibas.jpg`, recorte de uma fotografia vertical). |
 | `padelJogos` | Caso Cruise Padel | 3:2 | 1500 px | Jogos em terra. |
-| `padelGrupo` | Caso Cruise Padel | 3:2 | 1500 px | O grupo a bordo. |
+| `padelGrupo` | Caso Cruise Padel (foto principal) | 3:2 | 1500 px | **Já colocada** (`img/cruise-padel-grupo.jpg`). |
 | `ep0`, `ep1`, `ep2` | Diário de Bordo | 16:9 | 1280 px | Miniaturas dos três episódios. |
 | *(ficheiro `img/partilha.jpg`)* | Pré-visualização ao partilhar o link | 1200×630 | 1200 px | Fotografia real do Marco. **Atualmente é um recorte da fotografia da abertura.** |
 | `imprensa.fotografia` | Recurso para imprensa | livre | alta resolução | Retrato para divulgação. |

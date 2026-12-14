@@ -50,7 +50,7 @@ window.SITE_CONFIG = {
     caraibas:    { src: "img/caraibas.jpg", alt: "Marco Lima, de boné e óculos de sol, numa praia de areia clara com um grande navio de cruzeiro atracado ao fundo", focus: "50% 50%", w: 803, h: 602 },
 
     padelJogos:  { src: "", alt: "", focus: "50% 50%", w: 1500, h: 1000 },
-    padelGrupo:  { src: "", alt: "", focus: "50% 40%", w: 1500, h: 1000 },
+    padelGrupo:  { src: "img/cruise-padel-grupo.jpg", alt: "Grupo numeroso, todo vestido de preto, a acenar nas escadas do convés de um navio, atrás de duas bandeiras amarelas do Cruise Padel", focus: "50% 50%", w: 1500, h: 999 },
 
     ep0:         { src: "", alt: "", focus: "50% 50%", w: 1280, h: 720 },
     ep1:         { src: "", alt: "", focus: "50% 50%", w: 1280, h: 720 },
