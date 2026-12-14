@@ -56,7 +56,7 @@ window.SITE_CONFIG = {
 
     ep0:         { src: "img/diario-virgin.jpg", alt: "Marco Lima a falar para a câmara, sentado a uma mesa, em frente a uma estante com maquetas de navios e uma boia com a inscrição Cruise Lovers", focus: "50% 40%", w: 1200, h: 900 },
     ep1:         { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 },
-    ep2:         { src: "", alt: "", focus: "50% 50%", w: 1200, h: 900 }
+    ep2:         { src: "img/diario-desde.jpg", alt: "Marco Lima, de fato azul e mãos cruzadas, em frente a uma estante com miniaturas de navios.", focus: "50% 30%", w: 1200, h: 900 }
   },
 
   /*
