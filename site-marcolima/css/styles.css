@@ -188,10 +188,16 @@ a[hidden], [data-link][hidden] { display: none; }
 .caso__texto p { max-width: 48ch; }
 .caso__fotos { display: grid; gap: 16px; align-content: start; }
 .slot--caso-a, .slot--caso-b { --ratio: 3 / 2; --ratio-m: 3 / 2; }
+.slot--caso-c { --ratio: 4 / 3; --ratio-m: 4 / 3; }
+.caso + .caso { margin-top: clamp(56px, 7vw, 104px); }
+/* Enquanto não há fotografia dos jogos em terra, o espaço não aparece vazio */
+.slot--caso-b:not(.tem-img) { display: none; }
 @media (min-width: 900px) {
   .caso { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(48px, 7vw, 112px); align-items: start; }
   .caso__fotos { grid-template-columns: 1fr; gap: 20px; }
   .slot--caso-b { width: 78%; justify-self: end; margin-top: -4px; }
+  .caso--inverso { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+  .caso--inverso .caso__fotos { order: -1; }
 }
 
 /* ===== 5. Diário de Bordo ===== */

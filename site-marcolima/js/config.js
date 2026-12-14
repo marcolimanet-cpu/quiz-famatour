@@ -51,6 +51,7 @@ window.SITE_CONFIG = {
 
     padelJogos:  { src: "", alt: "", focus: "50% 50%", w: 1500, h: 1000 },
     padelGrupo:  { src: "img/cruise-padel-grupo.jpg", alt: "Grupo numeroso, todo vestido de preto, a acenar nas escadas do convés de um navio, atrás de duas bandeiras amarelas do Cruise Padel", focus: "50% 50%", w: 1500, h: 999 },
+    f1:          { src: "img/f1-abu-dhabi.jpg", alt: "Marco Lima, de chapéu, óculos de sol e camisa coral, de braços cruzados, ao lado de um monolugar de Fórmula 1 com as cores da MSC exposto no convés de um navio", focus: "50% 50%", w: 1400, h: 1050 },
 
     ep0:         { src: "", alt: "", focus: "50% 50%", w: 1280, h: 720 },
     ep1:         { src: "", alt: "", focus: "50% 50%", w: 1280, h: 720 },
@@ -70,7 +71,8 @@ window.SITE_CONFIG = {
     ilhasGregas: "",
     golfoPersico: "",
     caraibas: "",
-    "padel-caso": ""
+    "padel-caso": "",
+    "f1-caso": ""
   },
 
   /*
