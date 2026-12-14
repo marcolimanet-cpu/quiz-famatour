@@ -17,7 +17,8 @@
 
 /* ===== Variáveis ===== */
 :root {
-  --azul: #14283A;          /* títulos, navegação, rodapé, botão principal */
+  --azul: #14283A;          /* navegação, rodapé, botão principal, texto */
+  --titulo: #123572;        /* títulos: a mesma cor dos logótipos da Famatour e do Cruise Lovers (11,6:1 sobre o fundo) */
   --ardosia: #354D60;       /* elementos secundários */
   --cinza: #65727E;         /* texto de apoio sobre o fundo principal (4,6:1) */
   --cinza-alt: #5B6874;     /* texto de apoio sobre fundos alternados (5,0:1) */
@@ -44,7 +45,7 @@ body {
   -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
 }
 img { display: block; max-width: 100%; }
-h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; color: var(--azul); letter-spacing: -0.01em; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; color: var(--titulo); letter-spacing: -0.01em; }
 p { margin: 0 0 1em; }
 ol, ul { margin: 0; padding: 0; list-style: none; }
 a { color: inherit; }
